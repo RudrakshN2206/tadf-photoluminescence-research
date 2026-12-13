@@ -1,0 +1,234 @@
+{
+  "input_sha256": {
+    "results/audit-001/published_records.csv": "afdf197e3a0f2d3e5df0aeca3ed985f28ceb22dac2b75b9f8b84c09e1b7961f8",
+    "results/audit-001/repeated_measurements.csv": "a98d5b27536ef96166338bf8e6492b7630a8f3bf0aba3b74276a60c8844368f4",
+    "data/curation/repeat_decisions.tsv": "cf5155feffe83d6953df97f7d4a805abc4a305e1336f01b140dd308c5372b294"
+  },
+  "reviewed_groups": 17,
+  "reviewed_records_by_disposition": {
+    "collapse": 1,
+    "exclude": 3,
+    "hold": 11,
+    "retain": 20
+  },
+  "published_rows": 643,
+  "eligible_rows": 628,
+  "measurement_doi_overrides": {
+    "380": "10.1021/acsami.8b11136"
+  },
+  "candidates": {
+    "verified_toluene": {
+      "train": {
+        "rows": 125,
+        "molecules": 118,
+        "verified_rows": 125,
+        "source_dois": 90,
+        "molecule_solvent_groups": 118,
+        "solvent_counts": {
+          "Cc1ccccc1": 125
+        },
+        "wavelength_nm_min_median_max": [
+          364.0,
+          498.0,
+          677.0
+        ],
+        "energy_ev_min_median_max": [
+          1.831376661742984,
+          2.489642570281125,
+          3.406159340659341
+        ]
+      },
+      "val": {
+        "rows": 63,
+        "molecules": 63,
+        "verified_rows": 63,
+        "source_dois": 54,
+        "molecule_solvent_groups": 63,
+        "solvent_counts": {
+          "Cc1ccccc1": 63
+        },
+        "wavelength_nm_min_median_max": [
+          344.0,
+          486.0,
+          672.0
+        ],
+        "energy_ev_min_median_max": [
+          1.845002976190476,
+          2.551115226337449,
+          3.604191860465117
+        ],
+        "shared_dois_with_train": 24
+      },
+      "test": {
+        "rows": 58,
+        "molecules": 58,
+        "verified_rows": 58,
+        "source_dois": 50,
+        "molecule_solvent_groups": 58,
+        "solvent_counts": {
+          "Cc1ccccc1": 58
+        },
+        "wavelength_nm_min_median_max": [
+          366.0,
+          494.0,
+          674.0
+        ],
+        "energy_ev_min_median_max": [
+          1.839528189910979,
+          2.509811904030159,
+          3.387546448087432
+        ],
+        "shared_dois_with_train": 27
+      }
+    },
+    "broader_toluene": {
+      "train": {
+        "rows": 321,
+        "molecules": 312,
+        "verified_rows": 125,
+        "source_dois": 182,
+        "molecule_solvent_groups": 312,
+        "solvent_counts": {
+          "Cc1ccccc1": 321
+        },
+        "wavelength_nm_min_median_max": [
+          319.0,
+          508.0,
+          755.0
+        ],
+        "energy_ev_min_median_max": [
+          1.642174834437086,
+          2.440633858267717,
+          3.886652037617555
+        ]
+      },
+      "val": {
+        "rows": 63,
+        "molecules": 63,
+        "verified_rows": 63,
+        "source_dois": 54,
+        "molecule_solvent_groups": 63,
+        "solvent_counts": {
+          "Cc1ccccc1": 63
+        },
+        "wavelength_nm_min_median_max": [
+          344.0,
+          486.0,
+          672.0
+        ],
+        "energy_ev_min_median_max": [
+          1.845002976190476,
+          2.551115226337449,
+          3.604191860465117
+        ],
+        "shared_dois_with_train": 33
+      },
+      "test": {
+        "rows": 58,
+        "molecules": 58,
+        "verified_rows": 58,
+        "source_dois": 50,
+        "molecule_solvent_groups": 58,
+        "solvent_counts": {
+          "Cc1ccccc1": 58
+        },
+        "wavelength_nm_min_median_max": [
+          366.0,
+          494.0,
+          674.0
+        ],
+        "energy_ev_min_median_max": [
+          1.839528189910979,
+          2.509811904030159,
+          3.387546448087432
+        ],
+        "shared_dois_with_train": 33
+      }
+    },
+    "solvent_aware": {
+      "train": {
+        "rows": 470,
+        "molecules": 429,
+        "verified_rows": 191,
+        "source_dois": 249,
+        "molecule_solvent_groups": 461,
+        "solvent_counts": {
+          "C1CCCCC1": 4,
+          "C1CCOC1": 59,
+          "CC#N": 4,
+          "CC1CCCO1": 1,
+          "CCCCCC": 5,
+          "CN(C)C=O": 2,
+          "CO": 1,
+          "CS(C)=O": 2,
+          "Cc1ccccc1": 321,
+          "ClC(Cl)Cl": 13,
+          "ClCCl": 58
+        },
+        "wavelength_nm_min_median_max": [
+          311.0,
+          502.0,
+          755.0
+        ],
+        "energy_ev_min_median_max": [
+          1.642174834437086,
+          2.469804780876494,
+          3.986630225080386
+        ]
+      },
+      "val": {
+        "rows": 80,
+        "molecules": 80,
+        "verified_rows": 80,
+        "source_dois": 70,
+        "molecule_solvent_groups": 80,
+        "solvent_counts": {
+          "C1CCOC1": 8,
+          "CC1CCCCC1": 1,
+          "CC1CCCO1": 1,
+          "CCCCCC": 1,
+          "Cc1ccccc1": 63,
+          "ClC(Cl)Cl": 1,
+          "ClCCl": 5
+        },
+        "wavelength_nm_min_median_max": [
+          344.0,
+          491.5,
+          672.0
+        ],
+        "energy_ev_min_median_max": [
+          1.845002976190476,
+          2.522570260626232,
+          3.604191860465117
+        ],
+        "shared_dois_with_train": 40
+      },
+      "test": {
+        "rows": 78,
+        "molecules": 78,
+        "verified_rows": 78,
+        "source_dois": 67,
+        "molecule_solvent_groups": 78,
+        "solvent_counts": {
+          "C1CCCCC1": 3,
+          "C1CCOC1": 7,
+          "CC1CCCCC1": 1,
+          "CCCCCC": 2,
+          "Cc1ccccc1": 58,
+          "ClCCl": 7
+        },
+        "wavelength_nm_min_median_max": [
+          366.0,
+          494.0,
+          674.0
+        ],
+        "energy_ev_min_median_max": [
+          1.839528189910979,
+          2.509811904030159,
+          3.387546448087432
+        ],
+        "shared_dois_with_train": 44
+      }
+    }
+  }
+}

@@ -1,0 +1,661 @@
+{
+  "protocol": "evaluation-protocol-001",
+  "input_sha256": {
+    "published_records.csv": "afdf197e3a0f2d3e5df0aeca3ed985f28ceb22dac2b75b9f8b84c09e1b7961f8",
+    "membership.csv": "0148f4c591d6f6661948303b0dc9ae269f5a4b68fae86cc5cef50a8ba39c9cd7",
+    "molecule_folds.csv": "09c723d1dd4e3742973a253297f027cda0da7040e9dc36ddeaf80c8deb21ba73",
+    "summary.json": "535c7cee13b609691f4e8bc575b17d1fc78dacf0fbd01dd23e24fc1315a66871"
+  },
+  "software": {
+    "rdkit": "2025.09.6",
+    "numpy": "2.5.5",
+    "scikit_learn": "1.9.1"
+  },
+  "fingerprint": {
+    "type": "Morgan bit vector",
+    "radius": 2,
+    "bits": 2048
+  },
+  "ridge_settings": {
+    "alpha": 1.0,
+    "solver": "lsqr",
+    "fit_intercept": true
+  },
+  "primary_scheme": "similarity_065",
+  "evaluated_verified_rows": 125,
+  "evaluated_verified_molecules": 118,
+  "results": {
+    "similarity_065": {
+      "pooled_molecule_weighted": {
+        "verified_toluene": {
+          "weighted_median": {
+            "mae_ev": 0.3120279538152483,
+            "fold_mae_min_ev": 0.2438217924999997,
+            "fold_mae_max_ev": 0.3769604811427067,
+            "fold_mae_sample_sd_ev": 0.053497377120432815
+          },
+          "morgan_ridge": {
+            "mae_ev": 0.23435120440878696,
+            "fold_mae_min_ev": 0.17272559977821633,
+            "fold_mae_max_ev": 0.30172455298626777,
+            "fold_mae_sample_sd_ev": 0.05179277919188916
+          }
+        },
+        "broader_toluene": {
+          "weighted_median": {
+            "mae_ev": 0.3144396246587996,
+            "fold_mae_min_ev": 0.25038148760362794,
+            "fold_mae_max_ev": 0.4031263114763052,
+            "fold_mae_sample_sd_ev": 0.06636839988546273
+          },
+          "morgan_ridge": {
+            "mae_ev": 0.2091165343784598,
+            "fold_mae_min_ev": 0.13272022528209487,
+            "fold_mae_max_ev": 0.305352921499744,
+            "fold_mae_sample_sd_ev": 0.0633480663218091
+          }
+        }
+      },
+      "paired": {
+        "weighted_median": {
+          "broader_minus_verified_mae_ev": 0.0024116708435513016,
+          "broader_lower_error_n": 57,
+          "broader_higher_error_n": 61,
+          "equal_error_n": 0
+        },
+        "morgan_ridge": {
+          "broader_minus_verified_mae_ev": -0.025234670030327158,
+          "broader_lower_error_n": 68,
+          "broader_higher_error_n": 50,
+          "equal_error_n": 0
+        }
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "verified_molecules": 30,
+          "verified_rows": 31,
+          "cohorts": {
+            "verified_toluene": {
+              "training_rows": 94,
+              "mae_ev": {
+                "weighted_median": 0.27908378629355374,
+                "morgan_ridge": 0.26692117690079625
+              }
+            },
+            "broader_toluene": {
+              "training_rows": 244,
+              "mae_ev": {
+                "weighted_median": 0.2521264808641408,
+                "morgan_ridge": 0.19792799837929503
+              }
+            }
+          },
+          "ridge_broader_minus_verified_mae_ev": -0.06899317852150122
+        },
+        {
+          "fold": 2,
+          "verified_molecules": 22,
+          "verified_rows": 23,
+          "cohorts": {
+            "verified_toluene": {
+              "training_rows": 102,
+              "mae_ev": {
+                "weighted_median": 0.3495700826114959,
+                "morgan_ridge": 0.30172455298626777
+              }
+            },
+            "broader_toluene": {
+              "training_rows": 261,
+              "mae_ev": {
+                "weighted_median": 0.4031263114763052,
+                "morgan_ridge": 0.305352921499744
+              }
+            }
+          },
+          "ridge_broader_minus_verified_mae_ev": 0.0036283685134762544
+        },
+        {
+          "fold": 3,
+          "verified_molecules": 22,
+          "verified_rows": 23,
+          "cohorts": {
+            "verified_toluene": {
+              "training_rows": 102,
+              "mae_ev": {
+                "weighted_median": 0.32268332380910153,
+                "morgan_ridge": 0.20212015909337977
+              }
+            },
+            "broader_toluene": {
+              "training_rows": 261,
+              "mae_ev": {
+                "weighted_median": 0.33964411494936075,
+                "morgan_ridge": 0.22709444327403028
+              }
+            }
+          },
+          "ridge_broader_minus_verified_mae_ev": 0.024974284180650508
+        },
+        {
+          "fold": 4,
+          "verified_molecules": 22,
+          "verified_rows": 23,
+          "cohorts": {
+            "verified_toluene": {
+              "training_rows": 102,
+              "mae_ev": {
+                "weighted_median": 0.2438217924999997,
+                "morgan_ridge": 0.21642090692454405
+              }
+            },
+            "broader_toluene": {
+              "training_rows": 260,
+              "mae_ev": {
+                "weighted_median": 0.25038148760362794,
+                "morgan_ridge": 0.13272022528209487
+              }
+            }
+          },
+          "ridge_broader_minus_verified_mae_ev": -0.08370068164244918
+        },
+        {
+          "fold": 5,
+          "verified_molecules": 22,
+          "verified_rows": 25,
+          "cohorts": {
+            "verified_toluene": {
+              "training_rows": 100,
+              "mae_ev": {
+                "weighted_median": 0.3769604811427067,
+                "morgan_ridge": 0.17272559977821633
+              }
+            },
+            "broader_toluene": {
+              "training_rows": 258,
+              "mae_ev": {
+                "weighted_median": 0.34957905341680273,
+                "morgan_ridge": 0.18655564200228564
+              }
+            }
+          },
+          "ridge_broader_minus_verified_mae_ev": 0.013830042224069306
+        }
+      ]
+    },
+    "random_molecule": {
+      "pooled_molecule_weighted": {
+        "verified_toluene": {
+          "weighted_median": {
+            "mae_ev": 0.29820104228264543,
+            "fold_mae_min_ev": 0.2420220326714503,
+            "fold_mae_max_ev": 0.3401399012188814,
+            "fold_mae_sample_sd_ev": 0.038196803657438
+          },
+          "morgan_ridge": {
+            "mae_ev": 0.18691907776456948,
+            "fold_mae_min_ev": 0.14579089484322252,
+            "fold_mae_max_ev": 0.201005791636339,
+            "fold_mae_sample_sd_ev": 0.02310517297782674
+          }
+        },
+        "broader_toluene": {
+          "weighted_median": {
+            "mae_ev": 0.300594890234819,
+            "fold_mae_min_ev": 0.24395839258003055,
+            "fold_mae_max_ev": 0.34336986696376914,
+            "fold_mae_sample_sd_ev": 0.04369581477093037
+          },
+          "morgan_ridge": {
+            "mae_ev": 0.18006650957285172,
+            "fold_mae_min_ev": 0.14531738704463307,
+            "fold_mae_max_ev": 0.20780530365567917,
+            "fold_mae_sample_sd_ev": 0.025020627534369826
+          }
+        }
+      },
+      "paired": {
+        "weighted_median": {
+          "broader_minus_verified_mae_ev": 0.002393847952173565,
+          "broader_lower_error_n": 57,
+          "broader_higher_error_n": 61,
+          "equal_error_n": 0
+        },
+        "morgan_ridge": {
+          "broader_minus_verified_mae_ev": -0.006852568191717739,
+          "broader_lower_error_n": 64,
+          "broader_higher_error_n": 53,
+          "equal_error_n": 1
+        }
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "verified_molecules": 24,
+          "verified_rows": 26,
+          "cohorts": {
+            "verified_toluene": {
+              "training_rows": 99,
+              "mae_ev": {
+                "weighted_median": 0.2420220326714503,
+                "morgan_ridge": 0.1914731676460617
+              }
+            },
+            "broader_toluene": {
+              "training_rows": 256,
+              "mae_ev": {
+                "weighted_median": 0.24395839258003055,
+                "morgan_ridge": 0.19827331443715226
+              }
+            }
+          },
+          "ridge_broader_minus_verified_mae_ev": 0.006800146791090561
+        },
+        {
+          "fold": 2,
+          "verified_molecules": 24,
+          "verified_rows": 25,
+          "cohorts": {
+            "verified_toluene": {
+              "training_rows": 100,
+              "mae_ev": {
+                "weighted_median": 0.3401399012188814,
+                "morgan_ridge": 0.1975690729470264
+              }
+            },
+            "broader_toluene": {
+              "training_rows": 256,
+              "mae_ev": {
+                "weighted_median": 0.34336986696376914,
+                "morgan_ridge": 0.18083640950923677
+              }
+            }
+          },
+          "ridge_broader_minus_verified_mae_ev": -0.01673266343778962
+        },
+        {
+          "fold": 3,
+          "verified_molecules": 23,
+          "verified_rows": 24,
+          "cohorts": {
+            "verified_toluene": {
+              "training_rows": 101,
+              "mae_ev": {
+                "weighted_median": 0.30190693722877593,
+                "morgan_ridge": 0.19748294875299252
+              }
+            },
+            "broader_toluene": {
+              "training_rows": 258,
+              "mae_ev": {
+                "weighted_median": 0.30780218809415666,
+                "morgan_ridge": 0.16606902457044811
+              }
+            }
+          },
+          "ridge_broader_minus_verified_mae_ev": -0.031413924182544406
+        },
+        {
+          "fold": 4,
+          "verified_molecules": 23,
+          "verified_rows": 25,
+          "cohorts": {
+            "verified_toluene": {
+              "training_rows": 100,
+              "mae_ev": {
+                "weighted_median": 0.2825184442353808,
+                "morgan_ridge": 0.14579089484322252
+              }
+            },
+            "broader_toluene": {
+              "training_rows": 256,
+              "mae_ev": {
+                "weighted_median": 0.2678040904886844,
+                "morgan_ridge": 0.14531738704463307
+              }
+            }
+          },
+          "ridge_broader_minus_verified_mae_ev": -0.00047350779858945646
+        },
+        {
+          "fold": 5,
+          "verified_molecules": 24,
+          "verified_rows": 25,
+          "cohorts": {
+            "verified_toluene": {
+              "training_rows": 100,
+              "mae_ev": {
+                "weighted_median": 0.3239188667628582,
+                "morgan_ridge": 0.201005791636339
+              }
+            },
+            "broader_toluene": {
+              "training_rows": 258,
+              "mae_ev": {
+                "weighted_median": 0.338973933802171,
+                "morgan_ridge": 0.20780530365567917
+              }
+            }
+          },
+          "ridge_broader_minus_verified_mae_ev": 0.006799512019340176
+        }
+      ]
+    },
+    "similarity_060": {
+      "pooled_molecule_weighted": {
+        "verified_toluene": {
+          "weighted_median": {
+            "mae_ev": 0.30060095074619153,
+            "fold_mae_min_ev": 0.24037351141088636,
+            "fold_mae_max_ev": 0.4197460019537506,
+            "fold_mae_sample_sd_ev": 0.07556633543447663
+          },
+          "morgan_ridge": {
+            "mae_ev": 0.21803086362375013,
+            "fold_mae_min_ev": 0.18964191193156027,
+            "fold_mae_max_ev": 0.2798319745130609,
+            "fold_mae_sample_sd_ev": 0.036838141079558295
+          }
+        },
+        "broader_toluene": {
+          "weighted_median": {
+            "mae_ev": 0.3172729597597522,
+            "fold_mae_min_ev": 0.257031541018078,
+            "fold_mae_max_ev": 0.41340806723870765,
+            "fold_mae_sample_sd_ev": 0.05988924463295515
+          },
+          "morgan_ridge": {
+            "mae_ev": 0.2116486220712478,
+            "fold_mae_min_ev": 0.17021587489150874,
+            "fold_mae_max_ev": 0.26122589925126977,
+            "fold_mae_sample_sd_ev": 0.041580575428986535
+          }
+        }
+      },
+      "paired": {
+        "weighted_median": {
+          "broader_minus_verified_mae_ev": 0.01667200901356069,
+          "broader_lower_error_n": 48,
+          "broader_higher_error_n": 69,
+          "equal_error_n": 1
+        },
+        "morgan_ridge": {
+          "broader_minus_verified_mae_ev": -0.0063822415525023116,
+          "broader_lower_error_n": 56,
+          "broader_higher_error_n": 62,
+          "equal_error_n": 0
+        }
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "verified_molecules": 24,
+          "verified_rows": 27,
+          "cohorts": {
+            "verified_toluene": {
+              "training_rows": 98,
+              "mae_ev": {
+                "weighted_median": 0.4197460019537506,
+                "morgan_ridge": 0.21106425167819073
+              }
+            },
+            "broader_toluene": {
+              "training_rows": 254,
+              "mae_ev": {
+                "weighted_median": 0.41340806723870765,
+                "morgan_ridge": 0.24810605576348635
+              }
+            }
+          },
+          "ridge_broader_minus_verified_mae_ev": 0.037041804085295615
+        },
+        {
+          "fold": 2,
+          "verified_molecules": 23,
+          "verified_rows": 25,
+          "cohorts": {
+            "verified_toluene": {
+              "training_rows": 100,
+              "mae_ev": {
+                "weighted_median": 0.25371608866812906,
+                "morgan_ridge": 0.18964191193156027
+              }
+            },
+            "broader_toluene": {
+              "training_rows": 257,
+              "mae_ev": {
+                "weighted_median": 0.285237179152955,
+                "morgan_ridge": 0.17021587489150874
+              }
+            }
+          },
+          "ridge_broader_minus_verified_mae_ev": -0.019426037040051525
+        },
+        {
+          "fold": 3,
+          "verified_molecules": 23,
+          "verified_rows": 23,
+          "cohorts": {
+            "verified_toluene": {
+              "training_rows": 102,
+              "mae_ev": {
+                "weighted_median": 0.33125548473819894,
+                "morgan_ridge": 0.19057736710093923
+              }
+            },
+            "broader_toluene": {
+              "training_rows": 259,
+              "mae_ev": {
+                "weighted_median": 0.32974905242451,
+                "morgan_ridge": 0.1760983783115936
+              }
+            }
+          },
+          "ridge_broader_minus_verified_mae_ev": -0.014478988789345615
+        },
+        {
+          "fold": 4,
+          "verified_molecules": 24,
+          "verified_rows": 25,
+          "cohorts": {
+            "verified_toluene": {
+              "training_rows": 100,
+              "mae_ev": {
+                "weighted_median": 0.25723740328974054,
+                "morgan_ridge": 0.2798319745130609
+              }
+            },
+            "broader_toluene": {
+              "training_rows": 257,
+              "mae_ev": {
+                "weighted_median": 0.3001239719669256,
+                "morgan_ridge": 0.26122589925126977
+              }
+            }
+          },
+          "ridge_broader_minus_verified_mae_ev": -0.018606075261791144
+        },
+        {
+          "fold": 5,
+          "verified_molecules": 24,
+          "verified_rows": 25,
+          "cohorts": {
+            "verified_toluene": {
+              "training_rows": 100,
+              "mae_ev": {
+                "weighted_median": 0.24037351141088636,
+                "morgan_ridge": 0.21671204421937437
+              }
+            },
+            "broader_toluene": {
+              "training_rows": 257,
+              "mae_ev": {
+                "weighted_median": 0.257031541018078,
+                "morgan_ridge": 0.19938927751590582
+              }
+            }
+          },
+          "ridge_broader_minus_verified_mae_ev": -0.01732276670346855
+        }
+      ]
+    },
+    "similarity_070": {
+      "pooled_molecule_weighted": {
+        "verified_toluene": {
+          "weighted_median": {
+            "mae_ev": 0.3157129130262896,
+            "fold_mae_min_ev": 0.21437691784951787,
+            "fold_mae_max_ev": 0.38107119710542536,
+            "fold_mae_sample_sd_ev": 0.07310629056593344
+          },
+          "morgan_ridge": {
+            "mae_ev": 0.2244657279521049,
+            "fold_mae_min_ev": 0.1845878083882115,
+            "fold_mae_max_ev": 0.2806148643336048,
+            "fold_mae_sample_sd_ev": 0.03819793895593284
+          }
+        },
+        "broader_toluene": {
+          "weighted_median": {
+            "mae_ev": 0.30558994129725003,
+            "fold_mae_min_ev": 0.22707826480078958,
+            "fold_mae_max_ev": 0.40486124238902355,
+            "fold_mae_sample_sd_ev": 0.07313646763394369
+          },
+          "morgan_ridge": {
+            "mae_ev": 0.2061708736974711,
+            "fold_mae_min_ev": 0.16037108750829857,
+            "fold_mae_max_ev": 0.23567733528110138,
+            "fold_mae_sample_sd_ev": 0.0319646106963937
+          }
+        }
+      },
+      "paired": {
+        "weighted_median": {
+          "broader_minus_verified_mae_ev": -0.010122971729039582,
+          "broader_lower_error_n": 56,
+          "broader_higher_error_n": 61,
+          "equal_error_n": 1
+        },
+        "morgan_ridge": {
+          "broader_minus_verified_mae_ev": -0.0182948542546338,
+          "broader_lower_error_n": 61,
+          "broader_higher_error_n": 57,
+          "equal_error_n": 0
+        }
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "verified_molecules": 22,
+          "verified_rows": 23,
+          "cohorts": {
+            "verified_toluene": {
+              "training_rows": 102,
+              "mae_ev": {
+                "weighted_median": 0.2637701444841767,
+                "morgan_ridge": 0.1962264226576951
+              }
+            },
+            "broader_toluene": {
+              "training_rows": 260,
+              "mae_ev": {
+                "weighted_median": 0.2632531125666525,
+                "morgan_ridge": 0.16037108750829857
+              }
+            }
+          },
+          "ridge_broader_minus_verified_mae_ev": -0.03585533514939654
+        },
+        {
+          "fold": 2,
+          "verified_molecules": 28,
+          "verified_rows": 31,
+          "cohorts": {
+            "verified_toluene": {
+              "training_rows": 94,
+              "mae_ev": {
+                "weighted_median": 0.36256307623549405,
+                "morgan_ridge": 0.1845878083882115
+              }
+            },
+            "broader_toluene": {
+              "training_rows": 246,
+              "mae_ev": {
+                "weighted_median": 0.28767618503266473,
+                "morgan_ridge": 0.19005194253757446
+              }
+            }
+          },
+          "ridge_broader_minus_verified_mae_ev": 0.005464134149362948
+        },
+        {
+          "fold": 3,
+          "verified_molecules": 25,
+          "verified_rows": 27,
+          "cohorts": {
+            "verified_toluene": {
+              "training_rows": 98,
+              "mae_ev": {
+                "weighted_median": 0.21437691784951787,
+                "morgan_ridge": 0.23264194936942797
+              }
+            },
+            "broader_toluene": {
+              "training_rows": 257,
+              "mae_ev": {
+                "weighted_median": 0.22707826480078958,
+                "morgan_ridge": 0.2150391171192807
+              }
+            }
+          },
+          "ridge_broader_minus_verified_mae_ev": -0.017602832250147277
+        },
+        {
+          "fold": 4,
+          "verified_molecules": 22,
+          "verified_rows": 23,
+          "cohorts": {
+            "verified_toluene": {
+              "training_rows": 102,
+              "mae_ev": {
+                "weighted_median": 0.38107119710542536,
+                "morgan_ridge": 0.24057068544398927
+              }
+            },
+            "broader_toluene": {
+              "training_rows": 259,
+              "mae_ev": {
+                "weighted_median": 0.40486124238902355,
+                "morgan_ridge": 0.23567733528110138
+              }
+            }
+          },
+          "ridge_broader_minus_verified_mae_ev": -0.004893350162887888
+        },
+        {
+          "fold": 5,
+          "verified_molecules": 21,
+          "verified_rows": 21,
+          "cohorts": {
+            "verified_toluene": {
+              "training_rows": 104,
+              "mae_ev": {
+                "weighted_median": 0.3598297686332928,
+                "morgan_ridge": 0.2806148643336048
+              }
+            },
+            "broader_toluene": {
+              "training_rows": 262,
+              "mae_ev": {
+                "weighted_median": 0.3632955934817275,
+                "morgan_ridge": 0.2341745464714614
+              }
+            }
+          },
+          "ridge_broader_minus_verified_mae_ev": -0.046440317862143365
+        }
+      ]
+    }
+  }
+}

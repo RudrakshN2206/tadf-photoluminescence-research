@@ -1,0 +1,526 @@
+{
+  "protocol": "representation-protocol-002",
+  "input_sha256": {
+    "published_records.csv": "afdf197e3a0f2d3e5df0aeca3ed985f28ceb22dac2b75b9f8b84c09e1b7961f8",
+    "membership.csv": "0148f4c591d6f6661948303b0dc9ae269f5a4b68fae86cc5cef50a8ba39c9cd7",
+    "molecule_folds.csv": "09c723d1dd4e3742973a253297f027cda0da7040e9dc36ddeaf80c8deb21ba73",
+    "summary.json": "535c7cee13b609691f4e8bc575b17d1fc78dacf0fbd01dd23e24fc1315a66871"
+  },
+  "archived_result_sha256": {
+    "summary.json": "591ff6af3efcf9c23b1fbe557698781c18452f4881a8cd902565014517163eb1",
+    "record_predictions.csv": "36d26eb10cd1a60c95609f8f60eca15480c8900497960894b0dd3d287714bbce",
+    "molecule_errors.csv": "00e141cf95d1de4db9f3a3204b74efaa863d88a5379741e11fe552f7b86b40d0"
+  },
+  "software": {
+    "rdkit": "2025.09.6",
+    "numpy": "2.5.5",
+    "scikit_learn": "1.9.1"
+  },
+  "descriptor_order": [
+    "molecular_weight",
+    "crippen_logp",
+    "tpsa",
+    "h_bond_acceptors",
+    "h_bond_donors",
+    "rotatable_bonds",
+    "rings",
+    "aromatic_rings",
+    "fraction_csp3",
+    "aromatic_heavy_atom_fraction",
+    "conjugated_heavy_bond_fraction",
+    "heteroatom_fraction"
+  ],
+  "preprocessing": "Weighted StandardScaler fit separately within each training fold",
+  "ridge_settings": {
+    "alpha": 1.0,
+    "solver": "lsqr",
+    "fit_intercept": true
+  },
+  "primary_scheme": "similarity_065",
+  "verified_records": 125,
+  "verified_molecules": 118,
+  "results": {
+    "similarity_065": {
+      "verified_toluene": {
+        "descriptor": {
+          "mae_ev": 0.2969595080408332,
+          "fold_mae_min_ev": 0.2060996776610654,
+          "fold_mae_max_ev": 0.36792730140851015,
+          "fold_mae_sample_sd_ev": 0.061682151602892164
+        },
+        "morgan": {
+          "mae_ev": 0.23435120440878696,
+          "fold_mae_min_ev": 0.17272559977821633,
+          "fold_mae_max_ev": 0.30172455298626777,
+          "fold_mae_sample_sd_ev": 0.05179277919188916
+        },
+        "median_reference": {
+          "mae_ev": 0.3120279538152483,
+          "fold_mae_min_ev": 0.2438217924999997,
+          "fold_mae_max_ev": 0.3769604811427067,
+          "fold_mae_sample_sd_ev": 0.053497377120432815
+        },
+        "descriptor_minus_morgan_mae_ev": 0.06260830363204627,
+        "descriptor_lower_error_n": 43,
+        "descriptor_higher_error_n": 75,
+        "equal_error_n": 0,
+        "folds": [
+          {
+            "fold": 1,
+            "molecules": 30,
+            "descriptor_mae_ev": 0.2060996776610654,
+            "morgan_mae_ev": 0.26692117690079625
+          },
+          {
+            "fold": 2,
+            "molecules": 22,
+            "descriptor_mae_ev": 0.36792730140851015,
+            "morgan_mae_ev": 0.30172455298626777
+          },
+          {
+            "fold": 3,
+            "molecules": 22,
+            "descriptor_mae_ev": 0.29873466370350843,
+            "morgan_mae_ev": 0.20212015909337977
+          },
+          {
+            "fold": 4,
+            "molecules": 22,
+            "descriptor_mae_ev": 0.3021236941430003,
+            "morgan_mae_ev": 0.21642090692454405
+          },
+          {
+            "fold": 5,
+            "molecules": 22,
+            "descriptor_mae_ev": 0.3429521416079975,
+            "morgan_mae_ev": 0.17272559977821633
+          }
+        ]
+      },
+      "broader_toluene": {
+        "descriptor": {
+          "mae_ev": 0.28050129891096814,
+          "fold_mae_min_ev": 0.19210696644977382,
+          "fold_mae_max_ev": 0.3591016813579532,
+          "fold_mae_sample_sd_ev": 0.06108627399580361
+        },
+        "morgan": {
+          "mae_ev": 0.2091165343784598,
+          "fold_mae_min_ev": 0.13272022528209487,
+          "fold_mae_max_ev": 0.305352921499744,
+          "fold_mae_sample_sd_ev": 0.0633480663218091
+        },
+        "median_reference": {
+          "mae_ev": 0.3144396246587996,
+          "fold_mae_min_ev": 0.25038148760362794,
+          "fold_mae_max_ev": 0.4031263114763052,
+          "fold_mae_sample_sd_ev": 0.06636839988546273
+        },
+        "descriptor_minus_morgan_mae_ev": 0.07138476453250836,
+        "descriptor_lower_error_n": 42,
+        "descriptor_higher_error_n": 76,
+        "equal_error_n": 0,
+        "folds": [
+          {
+            "fold": 1,
+            "molecules": 30,
+            "descriptor_mae_ev": 0.19210696644977382,
+            "morgan_mae_ev": 0.19792799837929503
+          },
+          {
+            "fold": 2,
+            "molecules": 22,
+            "descriptor_mae_ev": 0.3591016813579532,
+            "morgan_mae_ev": 0.305352921499744
+          },
+          {
+            "fold": 3,
+            "molecules": 22,
+            "descriptor_mae_ev": 0.28798937636943284,
+            "morgan_mae_ev": 0.22709444327403028
+          },
+          {
+            "fold": 4,
+            "molecules": 22,
+            "descriptor_mae_ev": 0.2820455999359622,
+            "morgan_mae_ev": 0.13272022528209487
+          },
+          {
+            "fold": 5,
+            "molecules": 22,
+            "descriptor_mae_ev": 0.3134062640639713,
+            "morgan_mae_ev": 0.18655564200228564
+          }
+        ]
+      }
+    },
+    "random_molecule": {
+      "verified_toluene": {
+        "descriptor": {
+          "mae_ev": 0.28120453519589245,
+          "fold_mae_min_ev": 0.22646945906854163,
+          "fold_mae_max_ev": 0.32423030849068113,
+          "fold_mae_sample_sd_ev": 0.04482231435573671
+        },
+        "morgan": {
+          "mae_ev": 0.18691907776456948,
+          "fold_mae_min_ev": 0.14579089484322252,
+          "fold_mae_max_ev": 0.201005791636339,
+          "fold_mae_sample_sd_ev": 0.02310517297782674
+        },
+        "median_reference": {
+          "mae_ev": 0.29820104228264543,
+          "fold_mae_min_ev": 0.2420220326714503,
+          "fold_mae_max_ev": 0.3401399012188814,
+          "fold_mae_sample_sd_ev": 0.038196803657438
+        },
+        "descriptor_minus_morgan_mae_ev": 0.09428545743132297,
+        "descriptor_lower_error_n": 37,
+        "descriptor_higher_error_n": 81,
+        "equal_error_n": 0,
+        "folds": [
+          {
+            "fold": 1,
+            "molecules": 24,
+            "descriptor_mae_ev": 0.24197610671261466,
+            "morgan_mae_ev": 0.1914731676460617
+          },
+          {
+            "fold": 2,
+            "molecules": 24,
+            "descriptor_mae_ev": 0.32069267628685594,
+            "morgan_mae_ev": 0.1975690729470264
+          },
+          {
+            "fold": 3,
+            "molecules": 23,
+            "descriptor_mae_ev": 0.2907721477728351,
+            "morgan_mae_ev": 0.19748294875299252
+          },
+          {
+            "fold": 4,
+            "molecules": 23,
+            "descriptor_mae_ev": 0.22646945906854163,
+            "morgan_mae_ev": 0.14579089484322252
+          },
+          {
+            "fold": 5,
+            "molecules": 24,
+            "descriptor_mae_ev": 0.32423030849068113,
+            "morgan_mae_ev": 0.201005791636339
+          }
+        ]
+      },
+      "broader_toluene": {
+        "descriptor": {
+          "mae_ev": 0.2611408198456283,
+          "fold_mae_min_ev": 0.21983250826854633,
+          "fold_mae_max_ev": 0.33434295073283327,
+          "fold_mae_sample_sd_ev": 0.044148560931566695
+        },
+        "morgan": {
+          "mae_ev": 0.18006650957285172,
+          "fold_mae_min_ev": 0.14531738704463307,
+          "fold_mae_max_ev": 0.20780530365567917,
+          "fold_mae_sample_sd_ev": 0.025020627534369826
+        },
+        "median_reference": {
+          "mae_ev": 0.300594890234819,
+          "fold_mae_min_ev": 0.24395839258003055,
+          "fold_mae_max_ev": 0.34336986696376914,
+          "fold_mae_sample_sd_ev": 0.04369581477093037
+        },
+        "descriptor_minus_morgan_mae_ev": 0.08107431027277656,
+        "descriptor_lower_error_n": 44,
+        "descriptor_higher_error_n": 74,
+        "equal_error_n": 0,
+        "folds": [
+          {
+            "fold": 1,
+            "molecules": 24,
+            "descriptor_mae_ev": 0.2358823592498809,
+            "morgan_mae_ev": 0.19827331443715226
+          },
+          {
+            "fold": 2,
+            "molecules": 24,
+            "descriptor_mae_ev": 0.25153282071766137,
+            "morgan_mae_ev": 0.18083640950923677
+          },
+          {
+            "fold": 3,
+            "molecules": 23,
+            "descriptor_mae_ev": 0.26244669194776343,
+            "morgan_mae_ev": 0.16606902457044811
+          },
+          {
+            "fold": 4,
+            "molecules": 23,
+            "descriptor_mae_ev": 0.21983250826854633,
+            "morgan_mae_ev": 0.14531738704463307
+          },
+          {
+            "fold": 5,
+            "molecules": 24,
+            "descriptor_mae_ev": 0.33434295073283327,
+            "morgan_mae_ev": 0.20780530365567917
+          }
+        ]
+      }
+    },
+    "similarity_060": {
+      "verified_toluene": {
+        "descriptor": {
+          "mae_ev": 0.2828209509947594,
+          "fold_mae_min_ev": 0.21535709911760564,
+          "fold_mae_max_ev": 0.3556930145309256,
+          "fold_mae_sample_sd_ev": 0.06382733634951711
+        },
+        "morgan": {
+          "mae_ev": 0.21803086362375013,
+          "fold_mae_min_ev": 0.18964191193156027,
+          "fold_mae_max_ev": 0.2798319745130609,
+          "fold_mae_sample_sd_ev": 0.036838141079558295
+        },
+        "median_reference": {
+          "mae_ev": 0.30060095074619153,
+          "fold_mae_min_ev": 0.24037351141088636,
+          "fold_mae_max_ev": 0.4197460019537506,
+          "fold_mae_sample_sd_ev": 0.07556633543447663
+        },
+        "descriptor_minus_morgan_mae_ev": 0.06479008737100929,
+        "descriptor_lower_error_n": 43,
+        "descriptor_higher_error_n": 75,
+        "equal_error_n": 0,
+        "folds": [
+          {
+            "fold": 1,
+            "molecules": 24,
+            "descriptor_mae_ev": 0.3556930145309256,
+            "morgan_mae_ev": 0.21106425167819073
+          },
+          {
+            "fold": 2,
+            "molecules": 23,
+            "descriptor_mae_ev": 0.21535709911760564,
+            "morgan_mae_ev": 0.18964191193156027
+          },
+          {
+            "fold": 3,
+            "molecules": 23,
+            "descriptor_mae_ev": 0.25716622563631775,
+            "morgan_mae_ev": 0.19057736710093923
+          },
+          {
+            "fold": 4,
+            "molecules": 24,
+            "descriptor_mae_ev": 0.2378774080722937,
+            "morgan_mae_ev": 0.2798319745130609
+          },
+          {
+            "fold": 5,
+            "molecules": 24,
+            "descriptor_mae_ev": 0.3441310668985044,
+            "morgan_mae_ev": 0.21671204421937437
+          }
+        ]
+      },
+      "broader_toluene": {
+        "descriptor": {
+          "mae_ev": 0.26822509836453895,
+          "fold_mae_min_ev": 0.20822026943441252,
+          "fold_mae_max_ev": 0.35254059599448007,
+          "fold_mae_sample_sd_ev": 0.05462134180562604
+        },
+        "morgan": {
+          "mae_ev": 0.2116486220712478,
+          "fold_mae_min_ev": 0.17021587489150874,
+          "fold_mae_max_ev": 0.26122589925126977,
+          "fold_mae_sample_sd_ev": 0.041580575428986535
+        },
+        "median_reference": {
+          "mae_ev": 0.3172729597597522,
+          "fold_mae_min_ev": 0.257031541018078,
+          "fold_mae_max_ev": 0.41340806723870765,
+          "fold_mae_sample_sd_ev": 0.05988924463295515
+        },
+        "descriptor_minus_morgan_mae_ev": 0.05657647629329114,
+        "descriptor_lower_error_n": 42,
+        "descriptor_higher_error_n": 76,
+        "equal_error_n": 0,
+        "folds": [
+          {
+            "fold": 1,
+            "molecules": 24,
+            "descriptor_mae_ev": 0.35254059599448007,
+            "morgan_mae_ev": 0.24810605576348635
+          },
+          {
+            "fold": 2,
+            "molecules": 23,
+            "descriptor_mae_ev": 0.20822026943441252,
+            "morgan_mae_ev": 0.17021587489150874
+          },
+          {
+            "fold": 3,
+            "molecules": 23,
+            "descriptor_mae_ev": 0.2388174091042544,
+            "morgan_mae_ev": 0.1760983783115936
+          },
+          {
+            "fold": 4,
+            "molecules": 24,
+            "descriptor_mae_ev": 0.2554701540992913,
+            "morgan_mae_ev": 0.26122589925126977
+          },
+          {
+            "fold": 5,
+            "molecules": 24,
+            "descriptor_mae_ev": 0.28235154159898934,
+            "morgan_mae_ev": 0.19938927751590582
+          }
+        ]
+      }
+    },
+    "similarity_070": {
+      "verified_toluene": {
+        "descriptor": {
+          "mae_ev": 0.2863282082624083,
+          "fold_mae_min_ev": 0.20876003495648612,
+          "fold_mae_max_ev": 0.36550243619838035,
+          "fold_mae_sample_sd_ev": 0.06438940317954561
+        },
+        "morgan": {
+          "mae_ev": 0.2244657279521049,
+          "fold_mae_min_ev": 0.1845878083882115,
+          "fold_mae_max_ev": 0.2806148643336048,
+          "fold_mae_sample_sd_ev": 0.03819793895593284
+        },
+        "median_reference": {
+          "mae_ev": 0.3157129130262896,
+          "fold_mae_min_ev": 0.21437691784951787,
+          "fold_mae_max_ev": 0.38107119710542536,
+          "fold_mae_sample_sd_ev": 0.07310629056593344
+        },
+        "descriptor_minus_morgan_mae_ev": 0.0618624803103034,
+        "descriptor_lower_error_n": 41,
+        "descriptor_higher_error_n": 77,
+        "equal_error_n": 0,
+        "folds": [
+          {
+            "fold": 1,
+            "molecules": 22,
+            "descriptor_mae_ev": 0.20876003495648612,
+            "morgan_mae_ev": 0.1962264226576951
+          },
+          {
+            "fold": 2,
+            "molecules": 28,
+            "descriptor_mae_ev": 0.2997532041092947,
+            "morgan_mae_ev": 0.1845878083882115
+          },
+          {
+            "fold": 3,
+            "molecules": 25,
+            "descriptor_mae_ev": 0.23691564539853927,
+            "morgan_mae_ev": 0.23264194936942797
+          },
+          {
+            "fold": 4,
+            "molecules": 22,
+            "descriptor_mae_ev": 0.32738526344235297,
+            "morgan_mae_ev": 0.24057068544398927
+          },
+          {
+            "fold": 5,
+            "molecules": 21,
+            "descriptor_mae_ev": 0.36550243619838035,
+            "morgan_mae_ev": 0.2806148643336048
+          }
+        ]
+      },
+      "broader_toluene": {
+        "descriptor": {
+          "mae_ev": 0.26498397580585314,
+          "fold_mae_min_ev": 0.1900947952577223,
+          "fold_mae_max_ev": 0.3128761335901065,
+          "fold_mae_sample_sd_ev": 0.04679008577332559
+        },
+        "morgan": {
+          "mae_ev": 0.2061708736974711,
+          "fold_mae_min_ev": 0.16037108750829857,
+          "fold_mae_max_ev": 0.23567733528110138,
+          "fold_mae_sample_sd_ev": 0.0319646106963937
+        },
+        "median_reference": {
+          "mae_ev": 0.30558994129725003,
+          "fold_mae_min_ev": 0.22707826480078958,
+          "fold_mae_max_ev": 0.40486124238902355,
+          "fold_mae_sample_sd_ev": 0.07313646763394369
+        },
+        "descriptor_minus_morgan_mae_ev": 0.05881310210838206,
+        "descriptor_lower_error_n": 45,
+        "descriptor_higher_error_n": 73,
+        "equal_error_n": 0,
+        "folds": [
+          {
+            "fold": 1,
+            "molecules": 22,
+            "descriptor_mae_ev": 0.1900947952577223,
+            "morgan_mae_ev": 0.16037108750829857
+          },
+          {
+            "fold": 2,
+            "molecules": 28,
+            "descriptor_mae_ev": 0.2728599107301261,
+            "morgan_mae_ev": 0.19005194253757446
+          },
+          {
+            "fold": 3,
+            "molecules": 25,
+            "descriptor_mae_ev": 0.2578559979473611,
+            "morgan_mae_ev": 0.2150391171192807
+          },
+          {
+            "fold": 4,
+            "molecules": 22,
+            "descriptor_mae_ev": 0.2922339724954995,
+            "morgan_mae_ev": 0.23567733528110138
+          },
+          {
+            "fold": 5,
+            "molecules": 21,
+            "descriptor_mae_ev": 0.3128761335901065,
+            "morgan_mae_ev": 0.2341745464714614
+          }
+        ]
+      }
+    }
+  },
+  "descriptor_training_policy_contrasts": {
+    "similarity_065": {
+      "broader_minus_verified_mae_ev": -0.016458209129865068,
+      "broader_lower_error_n": 66,
+      "broader_higher_error_n": 52,
+      "equal_error_n": 0
+    },
+    "random_molecule": {
+      "broader_minus_verified_mae_ev": -0.020063715350264136,
+      "broader_lower_error_n": 65,
+      "broader_higher_error_n": 53,
+      "equal_error_n": 0
+    },
+    "similarity_060": {
+      "broader_minus_verified_mae_ev": -0.014595852630220453,
+      "broader_lower_error_n": 66,
+      "broader_higher_error_n": 52,
+      "equal_error_n": 0
+    },
+    "similarity_070": {
+      "broader_minus_verified_mae_ev": -0.02134423245655514,
+      "broader_lower_error_n": 73,
+      "broader_higher_error_n": 45,
+      "equal_error_n": 0
+    }
+  }
+}

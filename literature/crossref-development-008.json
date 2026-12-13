@@ -1,0 +1,1916 @@
+{
+  "source": "Crossref REST API",
+  "retrieved_on": "2026-12-06",
+  "works": [
+    {
+      "doi": "10.1002/adfm.201302907",
+      "status": "ok",
+      "title": "Bisanthracene‐Based Donor–Acceptor‐type Light‐Emitting Dopants: Highly Efficient Deep‐Blue Emission in Organic Light‐Emitting Devices",
+      "title_cues": [
+        "dopant"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "host"
+      ]
+    },
+    {
+      "doi": "10.1002/adfm.201606384",
+      "status": "ok",
+      "title": "Naphthothiadiazole‐Based Near‐Infrared Emitter with a Photoluminescence Quantum Yield of 60% in Neat Film and External Quantum Efficiencies of up to 3.9% in Nondoped OLEDs",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1002/adfm.201802031",
+      "status": "ok",
+      "title": "High‐Performance Dibenzoheteraborin‐Based Thermally Activated Delayed Fluorescence Emitters: Molecular Architectonics for Concurrently Achieving Narrowband Emission and Efficient Triplet–Singlet Spin Conversion",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1002/adfm.201908839",
+      "status": "ok",
+      "title": "A Red Thermally Activated Delayed Fluorescence Emitter Simultaneously Having High Photoluminescence Quantum Efficiency and Preferentially Horizontal Emitting Dipole Orientation",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1002/adfm.202105805",
+      "status": "ok",
+      "title": "Achieving Narrow FWHM and High EQE Over 38% in Blue OLEDs Using Rigid Heteroatom‐Based Deep Blue TADF Sensitized Host",
+      "title_cues": [
+        "host",
+        "sensitizer"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "host",
+        "sensitizer",
+        "hyperfluorescence",
+        "dopant",
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1002/adfm.202411957",
+      "status": "ok",
+      "title": "Simultaneously Improving Radiative Decay and Reverse Intersystem Crossing in Space‐Confined Through‐Space Charge‐Transfer (TSCT) Emitter by Strong Intermolecular TSCT Enabled by a Planar Donor",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "sensitizer",
+        "hyperfluorescence",
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1002/adfm.202420489",
+      "status": "ok",
+      "title": "Stepwise Planarizing Geometries of D–A Type Red Thermally Activated Delayed Fluorescence Molecules in Condensed States Toward High‐Efficiency Red/NIR OLEDs",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": [
+        "dopant",
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.202003885",
+      "status": "ok",
+      "title": "Highly Efficient Thermally Activated Delayed Fluorescence via an Unconjugated Donor–Acceptor System Realizing EQE of Over 30%",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.202200537",
+      "status": "ok",
+      "title": "Deep‐Blue OLEDs with Rec.2020 Blue Gamut Compliance and EQE Over 22% Achieved by Conformation Engineering",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.202307725",
+      "status": "ok",
+      "title": "An A‐D‐A‐Type Thermally Activated Delayed Fluorescence Emitter with Intrinsic Yellow Emission Realizing Record‐High Red/NIR OLEDs upon Modulating Intermolecular Aggregations",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1002/adma.202408816",
+      "status": "ok",
+      "title": "Enhancing Spin–Orbit Coupling in an Indolocarbazole Multiresonance Emitter by a Sulfur‐Containing Peripheral Substituent for a Fast Reverse Intersystem Crossing",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1002/adom.201600304",
+      "status": "ok",
+      "title": "Tailoring Optoelectronic Properties of Phenanthroline‐Based Thermally Activated Delayed Fluorescence Emitters through Isomer Engineering",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1002/adom.201700145",
+      "status": "ok",
+      "title": "A Red Fluorescent Emitter with a Simultaneous Hybrid Local and Charge Transfer Excited State and Aggregation‐Induced Emission for High‐Efficiency, Low Efficiency Roll‐Off OLEDs",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "host",
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1002/adom.201700334",
+      "status": "ok",
+      "title": "Introduction of Twisted Backbone: A New Strategy to Achieve Efficient Blue Fluorescence Emitter with Delayed Emission",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1002/adom.201801071",
+      "status": "ok",
+      "title": "Incorporating Thermally Activated Delayed Fluorescence into Mechanochromic Luminescent Emitters: High‐Performance Solution‐Processed Yellow Organic Light Emitting Diodes",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1002/adom.201900727",
+      "status": "ok",
+      "title": "Multifunctional Thermally Activated Delayed Fluorescence Emitters and Insight into Multicolor‐Mechanochromism Promoted by Weak Intra‐ and Intermolecular Interactions",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1002/adom.202001027",
+      "status": "ok",
+      "title": "An Effective Design Strategy for Robust Aggregation‐Induced Delayed Fluorescence Luminogens to Improve Efficiency Stability of Nondoped and Doped OLEDs",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1002/adom.202100970",
+      "status": "ok",
+      "title": "Self‐Host Thermally Activated Delayed Fluorescence Material with Aggregation‐Induced Emission Character: Multi‐Functional Applications in OLEDs",
+      "title_cues": [
+        "host"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "host",
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1002/adom.202202267",
+      "status": "ok",
+      "title": "Novel Multiple Resonance Type TADF Emitter as Blue Component for Highly Efficient Blue‐Hazard‐Free White Organic Light‐Emitting Diodes",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1002/adom.202300368",
+      "status": "ok",
+      "title": "A Donor‐ π ‐Acceptor Type Red Thermally Activated Delayed Fluorescence Emitter Featuring Spiro as the Bridge Exhibiting Aggregation‐Induced Emission Activity and Outstanding Efficiencies in Organic Light‐Emitting Diodes",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1002/ange.201906575",
+      "status": "ok",
+      "title": "Red/Near‐Infrared Thermally Activated Delayed Fluorescence OLEDs with Near 100 % Internal Quantum Efficiency",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1002/anie.202016089",
+      "status": "ok",
+      "title": "Highly Efficient Near‐Infrared Electrofluorescence from a Thermally Activated Delayed Fluorescence Molecule",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": [
+        "sensitizer",
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1002/chem.201805323",
+      "status": "ok",
+      "title": "Synthesis of Linear and V‐Shaped Carbazolyl‐Substituted Pyridine‐3,5‐dicarbonitriles Exhibiting Efficient Bipolar Charge Transport and E‐Type Fluorescence",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": [
+        "host",
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1002/chem.202401250",
+      "status": "ok",
+      "title": "Structure Engineering of Acridine Donor to Optimize Color Purity of Blue Thermally Activated Delayed Fluorescence Emitters",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1002/ejoc.201900189",
+      "status": "ok",
+      "title": "Synthesis and Photophysical Studies of Dibenzophosphole Oxides with D–A–D Triad Structures",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1016/j.cej.2020.126173",
+      "status": "ok",
+      "title": "Regulating the photophysical properties of highly twisted TADF emitters by concurrent through-space/-bond charge transfer",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.cej.2020.127418",
+      "status": "ok",
+      "title": "Triptycene-imbedded thermally activated delayed fluorescence emitters with excellent film morphologies for applications in efficient nondoped and doped organic light-emitting devices",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.cej.2020.127591",
+      "status": "ok",
+      "title": "Enhancing spin-orbital coupling in deep-blue/blue TADF emitters by minimizing the distance from the heteroatoms in donors to acceptors",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.cej.2021.128574",
+      "status": "ok",
+      "title": "High efficiency and extremely low roll-off solution- and vacuum-processed OLEDs based on isophthalonitrile blue TADF emitter",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.cej.2021.133078",
+      "status": "ok",
+      "title": "Molecular engineering by σ-linkers enables delayed fluorescence emitters for high-efficiency sky-blue solution-processed OLEDs",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.cej.2021.133221",
+      "status": "ok",
+      "title": "The selective regulation of borylation site based on one-shot electrophilic C–H borylation reaction, achieving highly efficient narrowband organic light-emitting diodes",
+      "title_cues": [],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.cej.2021.133249",
+      "status": "ok",
+      "title": "Multifunctional luminophores with dual emitting cores: TADF emitters with AIE properties for efficient solution- and evaporation-processed doped and non-doped OLEDs",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.cej.2022.134934",
+      "status": "ok",
+      "title": "Creating efficient delayed fluorescence luminogens with acridine-based spiro donors to improve horizontal dipole orientation for high-performance OLEDs",
+      "title_cues": [],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.cej.2022.135775",
+      "status": "ok",
+      "title": "Controlling the conjugation extension inside acceptors for enhancing reverse intersystem crossing of red thermally activated delayed fluorescence emitters",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.cej.2022.139201",
+      "status": "ok",
+      "title": "Planar D-σ-A type thermally activated delayed fluorescence material with Intra- and intermolecular charge transfer characteristics",
+      "title_cues": [],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.cej.2022.141061",
+      "status": "ok",
+      "title": "Asymmetric intramolecular charge transfer enables highly efficient red thermally activated delayed fluorescent emitters",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.cej.2023.146897",
+      "status": "ok",
+      "title": "Molecular design strategies for the highly efficient vacuum and solution-processable long wavelength thermally activated delayed fluorescence emitters",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.cej.2024.149692",
+      "status": "ok",
+      "title": "Dual fluorescence induced thermally activated delayed fluorescence materials based on 2,4-Diphenylthieno[3,2-d]pyrimidine with an efficient single-molecular white electroluminescence",
+      "title_cues": [],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.cej.2024.154048",
+      "status": "ok",
+      "title": "Strategic molecular design of efficient solution- and vacuum-processable deep-red thermally activated delayed fluorescence emitters featuring remarkable color saturation",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.cej.2024.158323",
+      "status": "ok",
+      "title": "Thermally activated delayed fluorescence sensitizer for high Förster energy transfer efficiency in blue hyper-fluorescent organic light-emitting diodes",
+      "title_cues": [
+        "sensitizer",
+        "hyperfluorescence"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2016.12.037",
+      "status": "ok",
+      "title": "Highly efficient and color tunable thermally activated delayed fluorescent emitters and their applications for the solution-processed OLEDs",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2017.02.035",
+      "status": "ok",
+      "title": "Tuning the emission from local excited-state to charge-transfer state transition in quinoxaline-based butterfly-shaped molecules: Efficient orange OLEDs based on thermally activated delayed fluorescence emitter",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2017.04.024",
+      "status": "ok",
+      "title": "Fine-tuning the emissions of highly efficient thermally activated delayed fluorescence emitters with different linking positions of electron-deficient substituent groups",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2019.03.016",
+      "status": "ok",
+      "title": "Enhancing performance for blue TADF emitters by introducing intramolecular CH⋯N hydrogen bonding between donor and acceptor",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2019.04.014",
+      "status": "ok",
+      "title": "2D-σ-2A type cruciform host material with silane core for highly efficient solution-processable green thermally activated delayed fluorescence organic light emitting diodes",
+      "title_cues": [
+        "host"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2019.107633",
+      "status": "ok",
+      "title": "Enhanced efficiency of thermally activated delayed fluorescence emitters by suitable substitution on isonicotinonitrile",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2019.107775",
+      "status": "ok",
+      "title": "Molecular design of highly effective thermally activated delayed fluorescence emitters based on ortho-substituted donor-acceptor-donor pyridinecarbonitrile derivatives and their application for high-performance OLEDs",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2019.107957",
+      "status": "ok",
+      "title": "Multi-substituted dibenzo[a,c]phenazine derivatives as solution-processable thermally activated delayed fluorescence materials for orange–red organic light-emitting diodes",
+      "title_cues": [],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2019.108179",
+      "status": "ok",
+      "title": "Benzoylpyridine-based TADF emitters with AIE feature for efficient non-doped OLEDs by both evaporation and solution process",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2020.108437",
+      "status": "ok",
+      "title": "Purine-based thermally activated delayed fluorescence emitters for efficient organic light-emitting diodes",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2020.108485",
+      "status": "ok",
+      "title": "Rigid indolocarbazole donor moiety for highly efficient thermally activated delayed fluorescent device",
+      "title_cues": [],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2020.108521",
+      "status": "ok",
+      "title": "A simple strategy to achieve efficient thermally activated delayed fluorescent emitters via enhancing electron donating ability of donors",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2020.108744",
+      "status": "ok",
+      "title": "3-Benzoyl-4H-chromen-4-one: A novel twisted acceptor for highly efficient thermally activated delayed fluorescence emitters",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2020.108781",
+      "status": "ok",
+      "title": "Donor engineering for diphenylsulfone derivatives with both thermally activated delayed fluorescence and aggregation-induced emission properties",
+      "title_cues": [],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2021.109208",
+      "status": "ok",
+      "title": "Adjusting the photophysical properties of AIE-active TADF emitters from through-bond to through-space charge transfer for high-performance solution-processed OLEDs",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2021.109392",
+      "status": "ok",
+      "title": "Difluoroboron locking tactic enhances photo- and electroluminescence of TADF emitter",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2021.109580",
+      "status": "ok",
+      "title": "Efficiency enhancement in orange red thermally activated delayed fluorescence OLEDs by using a rigid di-indolocarbazole donor moiety",
+      "title_cues": [],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2021.109649",
+      "status": "ok",
+      "title": "Low efficiency roll-off thermally activated delayed fluorescence emitters for non-doped OLEDs: Substitution effect of thioether and sulfone groups",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2022.110373",
+      "status": "ok",
+      "title": "Pyrimidine-based thermally activated delayed fluorescent materials with unique asymmetry for highly-efficient organic light-emitting diodes",
+      "title_cues": [],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2022.110430",
+      "status": "ok",
+      "title": "tert-Butyltriazine-Diphenylaminocarbazole based TADF materials: π-Bridge modification for enhanced kRISC and efficiency stability",
+      "title_cues": [],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2022.110634",
+      "status": "ok",
+      "title": "Dipyrido[3,2-a:2′,3′-c]phenazine acceptor based thermally activated delayed fluorescence emitters",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2023.111104",
+      "status": "ok",
+      "title": "Performance enhancement in thermally activated delayed fluorescence emitters by multi-fold layout",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2023.111125",
+      "status": "ok",
+      "title": "Design, synthesis, and electroluminescence of red TADF dyes based on cyanophenanthrene",
+      "title_cues": [],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2023.111200",
+      "status": "ok",
+      "title": "Improved device efficiency and lifetime of green thermally activated delayed fluorescence materials with multiple donors and cyano substitution",
+      "title_cues": [],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2023.111250",
+      "status": "ok",
+      "title": "Steric modulation of thermally activated delayed fluorescence-type host for high quantum efficiency in blue phosphorescent organic light-emitting diodes",
+      "title_cues": [
+        "host"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2023.111314",
+      "status": "ok",
+      "title": "Modulating optoelectronic properties of red TADF emitters based on acenaphtho[1,2-b]quinoxaline-3,4-dicarbonitrile through isomeric engineering",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2023.111503",
+      "status": "ok",
+      "title": "Acridin-9(10H)-one based thermally activated delayed fluorescence emitter for highly efficient green OLED",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2023.111515",
+      "status": "ok",
+      "title": "Highly rigid polycyclic acceptors by incorporating quinoxaline and naphthalimideacridine towards red TADF emitters",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2023.111568",
+      "status": "ok",
+      "title": "Rational design of dibenzo[a,c]phenazine-derived isomeric thermally activated delayed fluorescence luminophores for efficient orange-red organic light-emitting diodes",
+      "title_cues": [],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2023.111763",
+      "status": "ok",
+      "title": "Advances in the design of functionalized 1,4-diazines as components for photo- or/and electroactive materials",
+      "title_cues": [],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2023.111858",
+      "status": "ok",
+      "title": "A peripheral modification strategy for high performance multi-resonance TADF emitters to construct sensitized OLEDs",
+      "title_cues": [
+        "sensitizer",
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2024.112118",
+      "status": "ok",
+      "title": "Effective exciplex host for solution-processed narrowband blue TADF-OLEDs using a 9-(dibenzo[b,d]thiophen-2-yl)-9H-carbazole analogue with an adamantane substituent",
+      "title_cues": [
+        "host",
+        "exciplex"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2024.112233",
+      "status": "ok",
+      "title": "Fine tuning of excited states by trifluoromethylphenyl for blue-shifted color and enhanced EQEs in thermally activated delayed fluorescence emitters",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2024.112398",
+      "status": "ok",
+      "title": "Design and synthesis of efficient red space-confined thermally activated delayed fluorescence emitter",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.dyepig.2024.112417",
+      "status": "ok",
+      "title": "Dicyanoimidazole-based organic small molecule fluorophores: Synthesis and luminescent properties",
+      "title_cues": [],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.jlumin.2021.118287",
+      "status": "ok",
+      "title": "Enhancement of performance of OLEDs using double indolo[3,2-b]indole electron-donors based emitter",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.jlumin.2021.118473",
+      "status": "ok",
+      "title": "Tuning of HOMO-LUMO localization for achieving thermally activated delayed fluorescence",
+      "title_cues": [],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.jlumin.2021.118683",
+      "status": "ok",
+      "title": "Extremely low efficiency roll-off in vacuum- and solution-processed deep-red/near-infrared OLEDs based on 1,8-naphthalimide TADF emitters",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.jlumin.2022.118926",
+      "status": "ok",
+      "title": "Chrysene and triphenylene based-fluorophores as non-doped deep blue emitters for triplet-triplet annihilation organic light-emitting diodes",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.jlumin.2023.119787",
+      "status": "ok",
+      "title": "Lifetime evaluation of thermally activated delayed fluorescence materials according to the positions of CN substituents",
+      "title_cues": [],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.jphotochem.2024.115922",
+      "status": "ok",
+      "title": "Thermally activated delayed fluorescence dyes featuring an intramolecular-locked azaryl ketone acceptor for electroluminescence application",
+      "title_cues": [],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.jphotochem.2024.116046",
+      "status": "ok",
+      "title": "Deep blue high-efficiency solution-processed triplet-triplet annihilation organic light-emitting diodes using bis(8-carbazol-N-yl)fluorene- and benzonitrile-modified anthracene/chrysene fluorescent emitters",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.molstruc.2024.141023",
+      "status": "ok",
+      "title": "Efficient thermally activated delayed fluorescence materials based on a quinoxaline-derived electron-acceptor",
+      "title_cues": [],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.mtener.2021.100818",
+      "status": "ok",
+      "title": "High-performance red and white organic light-emitting diodes based on a novel red thermally activated delayed fluorescence emitter in an exciplex matrix",
+      "title_cues": [
+        "exciplex",
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.optmat.2019.05.040",
+      "status": "ok",
+      "title": "Blue thermally activated delayed fluorescence emitters based on a constructing strategy with diversed donors and oxadiazole acceptor and their efficient electroluminescent devices",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.orgel.2017.06.034",
+      "status": "ok",
+      "title": "Near-infrared thermally activated delayed fluorescent dendrimers for the efficient non-doped solution-processed organic light-emitting diodes",
+      "title_cues": [],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.orgel.2018.04.045",
+      "status": "ok",
+      "title": "Realizing efficient red thermally activated delayed fluorescence organic light-emitting diodes using phenoxazine/phenothiazine-phenanthrene hybrids",
+      "title_cues": [],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.orgel.2019.105550",
+      "status": "ok",
+      "title": "From sky blue to orange red: Accomplishment of single-emitter full-color electroluminescence via manipulating intermolecular π-π interactions",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.orgel.2021.106245",
+      "status": "ok",
+      "title": "Novel D-σ-A type thermally activated delayed fluorescence emitters with C–S σ bond for the orange-red OLEDs",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.orgel.2021.106275",
+      "status": "ok",
+      "title": "A periphery cladding strategy to improve the performance of narrowband emitters, achieving deep-blue OLEDs with CIEy < 0.08 and external quantum efficiency approaching 20%",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.orgel.2021.106415",
+      "status": "ok",
+      "title": "Efficient and stable single-emitting-layer white organic light-emitting diodes by employing all thermally activated delayed fluorescence emitters",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.orgel.2022.106442",
+      "status": "ok",
+      "title": "Creation of a thermally cross-linkable encapsulated TADF molecule for highly efficient solution-processed hybrid white OLEDs",
+      "title_cues": [],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.orgel.2022.106450",
+      "status": "ok",
+      "title": "Phenylpyridine and carbazole based host materials for highly efficient blue TADF OLEDs",
+      "title_cues": [
+        "host"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.orgel.2023.106795",
+      "status": "ok",
+      "title": "Carbazole-based thermally activated delayed fluorescent emitters for efficient pure blue organic light-emitting diodes",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1016/j.synthmet.2024.117551",
+      "status": "ok",
+      "title": "Rational design of blue TADF host of various polarity according to cyano- group applicable to blue thermally activated delayed fluorescence emitter",
+      "title_cues": [
+        "host",
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1021/acsami.8b11136",
+      "status": "ok",
+      "title": "Deep-Blue Oxadiazole-Containing Thermally Activated Delayed Fluorescence Emitters for Organic Light-Emitting Diodes",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": false,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1039/c5cc00307e",
+      "status": "ok",
+      "title": "High efficiency pure blue thermally activated delayed fluorescence molecules having 10H-phenoxaborin and acridan units",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1039/c5tc00779h",
+      "status": "ok",
+      "title": "Simultaneous harvesting of triplet excitons in OLEDs by both guest and host materials with an intramolecular charge-transfer feature via triplet–triplet annihilation",
+      "title_cues": [
+        "host"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "host"
+      ]
+    },
+    {
+      "doi": "10.1039/c7tc00025a",
+      "status": "ok",
+      "title": "Teaching an old acceptor new tricks: rationally employing 2,1,3-benzothiadiazole as input to design a highly efficient red thermally activated delayed fluorescence emitter",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/c7tc00457e",
+      "status": "ok",
+      "title": "Thermally activated delayed fluorescence emitters with a m,m-di-tert-butyl-carbazolyl benzoylpyridine core achieving extremely high blue electroluminescence efficiencies",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/c7tc05576e",
+      "status": "ok",
+      "title": "Highly efficient green organic light emitting diodes with phenanthroimidazole-based thermally activated delayed fluorescence emitters",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/c8ra10658d",
+      "status": "ok",
+      "title": "Low energy consumption phosphorescent organic light-emitting diodes using phenyl anthracenone derivatives as the host featuring bipolar and thermally activated delayed fluorescence",
+      "title_cues": [
+        "host"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "host"
+      ]
+    },
+    {
+      "doi": "10.1039/c8sc05456h",
+      "status": "ok",
+      "title": "Design of efficient thermally activated delayed fluorescence blue host for high performance solution-processed hybrid white organic light emitting diodes",
+      "title_cues": [
+        "host"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "host"
+      ]
+    },
+    {
+      "doi": "10.1039/c8tc01656a",
+      "status": "ok",
+      "title": "Revealing the new potential of an indandione unit for constructing efficient yellow thermally activated delayed fluorescence emitters with short emissive lifetimes",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/c8tc01698d",
+      "status": "ok",
+      "title": "Emitters with a pyridine-3,5-dicarbonitrile core and short delayed fluorescence lifetimes of about 1.5 μs: orange-red TADF-based OLEDs with very slow efficiency roll-offs at high luminance",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1039/c8tc02050g",
+      "status": "ok",
+      "title": "Blue-shifted emission color and high quantum efficiency in solution-processed blue thermally activated delayed fluorescence organic light-emitting diodes using an intermolecular interaction suppressing host decorated with blocking groups",
+      "title_cues": [
+        "host"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "host"
+      ]
+    },
+    {
+      "doi": "10.1039/c8tc02179a",
+      "status": "ok",
+      "title": "Efficient solution-processed orange-red organic light-emitting diodes based on a novel thermally activated delayed fluorescence emitter",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/c8tc02849d",
+      "status": "ok",
+      "title": "Designing dual emitting cores for highly efficient thermally activated delayed fluorescent emitters",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1039/c8tc06081a",
+      "status": "ok",
+      "title": "Isomeric thermally activated delayed fluorescence emitters based on indolo[2,3- b ]acridine electron-donor: a compromising optimization for efficient orange–red organic light-emitting diodes",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/c9nj03184g",
+      "status": "ok",
+      "title": "Novel yellow thermally activated delayed fluorescence emitters for highly efficient full-TADF WOLEDs with low driving voltages and remarkable color stability",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/c9tc00346k",
+      "status": "ok",
+      "title": "Naphthyridine-based emitters simultaneously exhibiting thermally activated delayed fluorescence and aggregation-induced emission for highly efficient non-doped fluorescent OLEDs",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/c9tc01498e",
+      "status": "ok",
+      "title": "Enhanced thermally activated delayed fluorescence through bridge modification in sulfone-based emitters employed in deep blue organic light-emitting diodes",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/c9tc01973a",
+      "status": "ok",
+      "title": "Tuning the emissive characteristics of TADF emitters by fusing heterocycles with acridine as donors: highly efficient orange to red organic light-emitting diodes with EQE over 20%",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/c9tc02032b",
+      "status": "ok",
+      "title": "Thermally activated delayed fluorescence emitters with low concentration sensitivity for highly efficient organic light emitting devices",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1039/c9tc02408e",
+      "status": "ok",
+      "title": "Suppression of benzophenone-induced triplet quenching for enhanced TADF performance",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/c9tc02467k",
+      "status": "ok",
+      "title": "Rational design of thermally activated delayed fluorescence emitters with aggregation-induced emission employing combined charge transfer pathways for fabricating efficient non-doped OLEDs",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/c9tc02491c",
+      "status": "ok",
+      "title": "High efficiency green TADF emitters of acridine donor and triazine acceptor D–A–D structures",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/c9tc03334c",
+      "status": "ok",
+      "title": "Spatial separation of a TADF sensitizer and fluorescent emitter with a core-dendron system to block the energy loss in deep blue organic light-emitting diodes",
+      "title_cues": [
+        "sensitizer",
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "sensitizer",
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/c9tc03582f",
+      "status": "ok",
+      "title": "High-efficiency pure blue thermally activated delayed fluorescence emitters with a preferentially horizontal emitting dipole orientation via a spiro-linked double D–A molecular architecture",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/c9tc03808f",
+      "status": "ok",
+      "title": "Multifunctional applications of triazine/carbazole hybrid thermally activated delayed fluorescence emitters in organic light emitting diodes",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "host",
+        "dopant",
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/c9tc04418c",
+      "status": "ok",
+      "title": "Highly efficient electroluminescence from evaporation- and solution-processable orange–red thermally activated delayed fluorescence emitters",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/c9tc05892c",
+      "status": "ok",
+      "title": "Rational design of efficient orange-red to red thermally activated delayed fluorescence emitters for OLEDs with external quantum efficiency of up to 26.0% and reduced efficiency roll-off",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/c9tc05917b",
+      "status": "ok",
+      "title": "Phenothiazine dioxide-containing derivatives as efficient hosts for blue, green and yellow thermally activated delayed fluorescence OLEDs",
+      "title_cues": [
+        "host"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "host"
+      ]
+    },
+    {
+      "doi": "10.1039/c9tc06497d",
+      "status": "ok",
+      "title": "Boron-containing D–A–A type TADF materials with tiny singlet–triplet energy splittings and high photoluminescence quantum yields for highly efficient OLEDs with low efficiency roll-offs",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1039/d0nj00905a",
+      "status": "ok",
+      "title": "A donor design strategy for triazine-carbazole blue thermally activated delayed fluorescence materials",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d0ra01925a",
+      "status": "ok",
+      "title": "Fused tetracyclic tris[1,2,4]triazolo[1,3,5]triazine as a novel rigid electron acceptor for efficient thermally activated delayed fluorescence emitters",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d0sc05631f",
+      "status": "ok",
+      "title": "Using fluorene to lock electronically active moieties in thermally activated delayed fluorescence emitters for high-performance non-doped organic light-emitting diodes with suppressed roll-off",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d0tc00039f",
+      "status": "ok",
+      "title": "A strategy to construct multifunctional TADF materials for deep blue and high efficiency yellow fluorescent devices",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": [
+        "host",
+        "sensitizer"
+      ]
+    },
+    {
+      "doi": "10.1039/d0tc00960a",
+      "status": "ok",
+      "title": "Color tuning of dibenzo[ a , c ]phenazine-2,7-dicarbonitrile-derived thermally activated delayed fluorescence emitters from yellow to deep-red",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d0tc01811b",
+      "status": "ok",
+      "title": "Highly efficient deep-blue fluorescence OLEDs with excellent charge balance based on phenanthro[9,10- d ]oxazole-anthracene derivatives",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d0tc01995j",
+      "status": "ok",
+      "title": "Isomerization enhanced quantum yield of dibenzo[ a,c ]phenazine-based thermally activated delayed fluorescence emitters for highly efficient orange OLEDs",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d0tc02289f",
+      "status": "ok",
+      "title": "Forcing dimethylacridine crooking to improve the efficiency of orange-red thermally activated delayed fluorescent emitters",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1039/d0tc03965a",
+      "status": "ok",
+      "title": "Intramolecular H-bond design for efficient orange–red thermally activated delayed fluorescence based on a rigid dibenzo[ f , h ]pyrido[2,3- b ]quinoxaline acceptor",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1039/d0tc04465b",
+      "status": "ok",
+      "title": "High efficiency and long lifetime orange-red thermally activated delayed fluorescent organic light emitting diodes by donor and acceptor engineering",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1039/d0tc04959j",
+      "status": "ok",
+      "title": "Constructing host-σ-guest structures to optimize the efficiency of non-doped solution-processed OLEDs",
+      "title_cues": [
+        "host"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "host",
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d0tc05395c",
+      "status": "ok",
+      "title": "Efficient and stable deep blue thermally activated delayed fluorescent molecules based on a bipyridine acceptor core",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d1ma00181g",
+      "status": "ok",
+      "title": "A 9-fluorenyl substitution strategy for aromatic-imide-based TADF emitters towards efficient and stable sky blue OLEDs with nearly 30% external quantum efficiency",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d1ma00738f",
+      "status": "ok",
+      "title": "Electron-withdrawing group modified carbazolophane donors for deep blue thermally activated delayed fluorescence OLEDs",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1039/d1qm01303c",
+      "status": "ok",
+      "title": "Acceptor modulation for blue and yellow TADF materials and fabrication of all-TADF white OLED",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d1tc03849d",
+      "status": "ok",
+      "title": "High performance non-doped green organic light emitting diodes via delayed fluorescence",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": [
+        "sensitizer",
+        "hyperfluorescence",
+        "dopant"
+      ]
+    },
+    {
+      "doi": "10.1039/d1tc04918f",
+      "status": "ok",
+      "title": "Fluorinated dibenzo[ a , c ]-phenazine-based green to red thermally activated delayed fluorescent OLED emitters",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d1tc04933j",
+      "status": "ok",
+      "title": "Ester-functionalized thermally activated delayed fluorescence materials",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1039/d1tc05696d",
+      "status": "ok",
+      "title": "Photoluminescence and electrochemiluminescence of thermally activated delayed fluorescence (TADF) emitters containing diphenylphosphine chalcogenide-substituted carbazole donors",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1039/d2cc00998f",
+      "status": "ok",
+      "title": "Circularly polarized-thermally activated delayed fluorescent materials based on chiral bicarbazole donors",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d2mh00639a",
+      "status": "ok",
+      "title": "A novel orange-red thermally activated delayed fluorescence emitter with high molecular rigidity and planarity realizing 32.5% external quantum efficiency in organic light-emitting diodes",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d2nj04063h",
+      "status": "ok",
+      "title": "New strategy for developing deep blue TADF materials with narrow emission and CIE y < 0.06 employing host materials as donors",
+      "title_cues": [
+        "host"
+      ],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1039/d2sc01543a",
+      "status": "ok",
+      "title": "Highly efficient and stable deep-blue OLEDs based on narrowband emitters featuring an orthogonal spiro-configured indolo[3,2,1- de ]acridine structure",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d2sc06335b",
+      "status": "ok",
+      "title": "Isomeric thermally activated delayed fluorescence emitters for highly efficient organic light-emitting diodes",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d2tc00017b",
+      "status": "ok",
+      "title": "Isomer engineering of dipyrido[3,2- a :3′,4′- c ]phenazine-acceptor-based red thermally activated delayed fluorescent emitters",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d2tc00212d",
+      "status": "ok",
+      "title": "Efficient thermally activated delayed fluorescence emitters based on a parallelly aligned bi-spiro-acridine donor",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d2tc02283d",
+      "status": "ok",
+      "title": "Fine-tuned asymmetric blue multiple resonance thermally activated delayed fluorescence emitters with high efficiency and narrow emission band",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1039/d2tc03448d",
+      "status": "ok",
+      "title": "Accelerating PLQY and RISC rates in deep-blue TADF materials with the acridin-9(10 H )-one acceptor by tuning the peripheral groups on carbazole donors",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1039/d2tc04403j",
+      "status": "ok",
+      "title": "Quinoxaline-based thermally activated delayed fluorescence emitters for highly efficient organic light-emitting diodes",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d3mh00445g",
+      "status": "ok",
+      "title": "A dual-locked triarylamine donor enables high-performance deep-red/NIR thermally activated delayed fluorescence organic light-emitting diodes",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d3mh01850d",
+      "status": "ok",
+      "title": "Anthracene derivatives with strong spin–orbit coupling and efficient high-lying reverse intersystem crossing beyond the El-Sayed rule",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1039/d3nj05730e",
+      "status": "ok",
+      "title": "Synthesis and luminescent properties of spiroacridine-imidazole derivatives",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1039/d3qm00051f",
+      "status": "ok",
+      "title": "Efficient thermally activated delayed fluorescence emitters with regioisomeric effects for red/near-infrared organic light-emitting diodes",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1039/d3qm01170d",
+      "status": "ok",
+      "title": "Multiplying the electroluminescence efficiencies of red TADF emitters via a regioisomeric approach of the donor unit",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d3qo01080e",
+      "status": "ok",
+      "title": "Improving the optoelectronic properties of blue hybridized local and charge-transfer emitters via rational utilization of intramolecular hydrogen bonds",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d3qo01542d",
+      "status": "ok",
+      "title": "Twisted organic TADF triads based on a diindolocarbazole donor for efficient photoisomerization of stilbene and photo-arylation of heteroarenes",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1039/d3sc06989c",
+      "status": "ok",
+      "title": "Achieving efficient and stable blue thermally activated delayed fluorescence organic light-emitting diodes based on four-coordinate fluoroboron emitters by simple substitution molecular engineering",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d3tc00499f",
+      "status": "ok",
+      "title": "Achieving high-performance narrowband blue MR-TADF emitters by suppressing isomer formation and extending π-conjugate skeletons",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d3tc01349a",
+      "status": "ok",
+      "title": "Ultra-deep-blue thermally actrivated delayed fluorescence emitters constructed by carbazole derivatives enable efficient solution-processed OLED with a CIE y of < 0.05",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d3tc01504a",
+      "status": "ok",
+      "title": "Isomerization design for improving the efficiency of red thermally activated delayed fluorescence emitters based on pyridopyrazinophenanthroline acceptor",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1039/d3tc02352d",
+      "status": "ok",
+      "title": "The influence of nitrogen doping of the acceptor in orange-red thermally activated delayed fluorescence emitters and OLEDs",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1039/d3tc02824k",
+      "status": "ok",
+      "title": "Optimizing the horizontal dipole orientation and dipole–dipole interaction of thermally activated delayed fluorescence emitters for high efficiency and low roll-off red OLEDs",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "host"
+      ]
+    },
+    {
+      "doi": "10.1039/d3tc02860g",
+      "status": "ok",
+      "title": "Multifunctional properties of D–A luminophores based on acenaphtopyrido[2,3- b ]pyrazine core: photophysics, photochemistry, and efficient solution-processed OLEDs",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": [
+        "sensitizer",
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d3tc03395c",
+      "status": "ok",
+      "title": "Developing versatile dendrimer host materials for solution-processed phosphorescence, TADF and multi-resonance narrow-band OLEDs",
+      "title_cues": [
+        "host"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "host"
+      ]
+    },
+    {
+      "doi": "10.1039/d3tc04292h",
+      "status": "ok",
+      "title": "Evaluation of acenes as potential acceptors in thermally activated delayed fluorescence emitters and the promise of a phenoxazine–naphthalene emitter for OLEDs",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d4mh00400k",
+      "status": "ok",
+      "title": "Intramolecular exciplex featuring a bis-sp 3 C-locked acceptor–donor–acceptor sandwich",
+      "title_cues": [
+        "exciplex"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "exciplex",
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d4nr03955f",
+      "status": "ok",
+      "title": "Pendant engineering in multiple-resonance thermally activated delayed fluorescence to yield charge-transfer and locally excited-state characteristics",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d4qm00779d",
+      "status": "ok",
+      "title": "Highly efficient top-emitting green phosphorescent OLEDs with a narrow band and slow efficiency roll-off for high-definition displays",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": [
+        "host"
+      ]
+    },
+    {
+      "doi": "10.1039/d4qo01751j",
+      "status": "ok",
+      "title": "An acridine and naphthalene-fused chromophore for Rec. 2020 standard deep-blue OLEDs with high color purity and low-efficiency roll-off",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d4sc02351j",
+      "status": "ok",
+      "title": "Elevating the upconversion performance of a multiple resonance thermally activated delayed fluorescence emitter via an embedded azepine approach",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1039/d4tc00288a",
+      "status": "ok",
+      "title": "Novel blue multiresonance thermally activated delayed fluorescence host materials, including Ge-based bulky groups",
+      "title_cues": [
+        "host"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "host",
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d4tc00606b",
+      "status": "ok",
+      "title": "Multifunctional tris(triazolo)triazine-based emitter with dual-TADF, RTP, AIEE and AIDF properties",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d4tc00801d",
+      "status": "ok",
+      "title": "Pyrazino[2,3- f ][1,10]phenanthroline-based color-tunable thermally activated delayed fluorescence emitters with AIE characteristics for high-efficiency organic light-emitting diodes",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d4tc00988f",
+      "status": "ok",
+      "title": "Efficient thermally activated delayed fluorophores featuring multi-donor arms and a π-extended acceptor core",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d4tc01214c",
+      "status": "ok",
+      "title": "Isomeric modulation of thermally activated delayed fluorescence in dibenzo[ a , c ]phenazine-based (deep) red emitters",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": []
+    },
+    {
+      "doi": "10.1039/d4tc01834f",
+      "status": "ok",
+      "title": "Highly efficient deep-red to near-infrared thermally activated delayed fluorescence organic light-emitting diodes using a 2,3-bis(4-cyanophenyl)quinoxaline-6,7-dicarbonitrile acceptor",
+      "title_cues": [],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d4tc03503h",
+      "status": "ok",
+      "title": "Narrow emission band ultraviolet/deep-blue thermally activated delayed fluorescence emitters modified with carbazole/carboline as a donor",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": [
+        "emitter"
+      ]
+    },
+    {
+      "doi": "10.1039/d4tc05314a",
+      "status": "ok",
+      "title": "Precision design for high-performance TADF emitters with novel interlock D–A frameworks",
+      "title_cues": [
+        "emitter"
+      ],
+      "abstract_available": true,
+      "abstract_cues": []
+    }
+  ]
+}

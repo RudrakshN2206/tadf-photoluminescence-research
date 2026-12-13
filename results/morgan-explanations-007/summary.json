@@ -1,0 +1,285 @@
+{
+  "protocol": "explanation-protocol-007",
+  "input_sha256": {
+    "published_records.csv": "afdf197e3a0f2d3e5df0aeca3ed985f28ceb22dac2b75b9f8b84c09e1b7961f8",
+    "membership.csv": "0148f4c591d6f6661948303b0dc9ae269f5a4b68fae86cc5cef50a8ba39c9cd7",
+    "molecule_folds.csv": "54049ccd93f61c836f191bd200f65c20c09bdb1d5ecacfaa6b2728c6e8925b2f",
+    "summary.json": "02d5bc27465fa98c6ac526f39365263d059e62478c87a4729b7d1dade2a47119"
+  },
+  "software": {
+    "rdkit": "2025.09.6",
+    "numpy": "2.5.5",
+    "scikit_learn": "1.9.1"
+  },
+  "archive_sha256": {
+    "summary.json": "94bc3708f40985c850ebc826b93ebf3ec1fc6448bc50e0dfb9426b116bbdb490",
+    "matched_record_intervals.csv": "3c47a01ef97d7853d6ebb3424e87755d38597bdfa10ff5b5ed0047a97ce6fa94"
+  },
+  "scheme": "publication_similarity_065",
+  "verified_evaluation_records_reconstructed": 125,
+  "max_center_difference_ev": 0.0,
+  "candidate_molecules_by_outcome": {
+    "close": 105,
+    "rescued": 1,
+    "new_miss": 2,
+    "persistent": 10
+  },
+  "cases": [
+    {
+      "case": "close",
+      "label": "Close prediction",
+      "canonical_smiles": "CC1(C)c2ccccc2N(c2ccc3c(c2)c2cc(N4c5ccccc5C(C)(C)c5ccccc54)ccc2c2nc4cc(F)c(F)cc4nc32)c2ccccc21",
+      "evaluation_fold": 3,
+      "calibration_fold": 4,
+      "record_ids": [
+        "338"
+      ],
+      "measurement_dois": [
+        "10.1039/d3tc02824k"
+      ],
+      "measured_ev": [
+        2.145055363321799
+      ],
+      "predicted_ev": 2.143831700825124,
+      "mae_ev": 0.0012236624966748266,
+      "max_residual_ev": 0.0012236624966748266,
+      "fixed_interval_ev": [
+        1.539768922074027,
+        2.7478944795762215
+      ],
+      "adaptive_interval_ev": [
+        1.6140082909921547,
+        2.6736551106580935
+      ],
+      "fixed_covers_all_measurements": true,
+      "adaptive_covers_all_measurements": true,
+      "nearest_training_smiles": "CC1(C)c2ccccc2N(c2ccc3c(c2)-c2nc4ccccc4cc2C3=O)c2ccccc21",
+      "nearest_training_tanimoto": 0.4482758620689655,
+      "intercept_ev": 2.896886487492312,
+      "sum_active_contributions_ev": -0.7530547866671878,
+      "reconstructed_ev": 2.143831700825124,
+      "active_bits": 40,
+      "ambiguous_active_bits": 20,
+      "top_positive": {
+        "case": "close",
+        "evaluation_fold": 3,
+        "canonical_smiles": "CC1(C)c2ccccc2N(c2ccc3c(c2)c2cc(N4c5ccccc5C(C)(C)c5ccccc54)ccc2c2nc4cc(F)c(F)cc4nc32)c2ccccc21",
+        "bit": 1825,
+        "contribution_ev": 0.07942212188996631,
+        "query_occurrences": 2,
+        "query_sparse_ids": "2473389857",
+        "query_atom_radii": "2473389857:10:1|2473389857:18:1",
+        "training_sparse_ids": "2473389857|3895717665",
+        "training_sparse_id_count": 2,
+        "query_ids_seen_in_training": 1,
+        "folded_bit_ambiguous_in_query_or_training": 1
+      },
+      "top_negative": {
+        "case": "close",
+        "evaluation_fold": 3,
+        "canonical_smiles": "CC1(C)c2ccccc2N(c2ccc3c(c2)c2cc(N4c5ccccc5C(C)(C)c5ccccc54)ccc2c2nc4cc(F)c(F)cc4nc32)c2ccccc21",
+        "bit": 1724,
+        "contribution_ev": -0.13335383317699115,
+        "query_occurrences": 2,
+        "query_sparse_ids": "3176806076",
+        "query_atom_radii": "3176806076:38:1|3176806076:49:1",
+        "training_sparse_ids": "3176806076",
+        "training_sparse_id_count": 1,
+        "query_ids_seen_in_training": 1,
+        "folded_bit_ambiguous_in_query_or_training": 0
+      }
+    },
+    {
+      "case": "rescued",
+      "label": "Adaptive interval rescue",
+      "canonical_smiles": "Cc1ccc2c(c1)c1cc(C)cc3c1n2-c1cc(N(c2ccc4c(c2)C(c2ccccc2)(c2ccccc2)c2ccccc2-4)c2c(C)cccc2C)cc2c1B3c1cc3c(cc1N2c1c(C)cccc1C)C(c1ccccc1)(c1ccccc1)c1ccccc1-3",
+      "evaluation_fold": 2,
+      "calibration_fold": 3,
+      "record_ids": [
+        "784"
+      ],
+      "measurement_dois": [
+        "10.1002/adom.202202267"
+      ],
+      "measured_ev": [
+        2.632360934182591
+      ],
+      "predicted_ev": 2.1818629011014647,
+      "mae_ev": 0.45049803308112635,
+      "max_residual_ev": 0.45049803308112635,
+      "fixed_interval_ev": [
+        1.8461827100936652,
+        2.517543092109264
+      ],
+      "adaptive_interval_ev": [
+        1.7112684466258095,
+        2.65245735557712
+      ],
+      "fixed_covers_all_measurements": false,
+      "adaptive_covers_all_measurements": true,
+      "nearest_training_smiles": "CC(C)(C)c1ccc(N(c2ccc(C(C)(C)C)cc2)c2cc3c4c(c2)N2c5ccccc5C(C)(C)c5cccc(c52)B4c2cc(C(C)(C)C)ccc2N3c2ccc(C(C)(C)C)cc2)cc1",
+      "nearest_training_tanimoto": 0.3541666666666667,
+      "intercept_ev": 2.953294725358467,
+      "sum_active_contributions_ev": -0.7714318242570024,
+      "reconstructed_ev": 2.1818629011014647,
+      "active_bits": 74,
+      "ambiguous_active_bits": 24,
+      "top_positive": {
+        "case": "rescued",
+        "evaluation_fold": 2,
+        "canonical_smiles": "Cc1ccc2c(c1)c1cc(C)cc3c1n2-c1cc(N(c2ccc4c(c2)C(c2ccccc2)(c2ccccc2)c2ccccc2-4)c2c(C)cccc2C)cc2c1B3c1cc3c(cc1N2c1c(C)cccc1C)C(c1ccccc1)(c1ccccc1)c1ccccc1-3",
+        "bit": 1039,
+        "contribution_ev": 0.09563536098187596,
+        "query_occurrences": 2,
+        "query_sparse_ids": "3692055567",
+        "query_atom_radii": "3692055567:48:2|3692055567:67:2",
+        "training_sparse_ids": "2240437263|3117292559|3692055567",
+        "training_sparse_id_count": 3,
+        "query_ids_seen_in_training": 1,
+        "folded_bit_ambiguous_in_query_or_training": 1
+      },
+      "top_negative": {
+        "case": "rescued",
+        "evaluation_fold": 2,
+        "canonical_smiles": "Cc1ccc2c(c1)c1cc(C)cc3c1n2-c1cc(N(c2ccc4c(c2)C(c2ccccc2)(c2ccccc2)c2ccccc2-4)c2c(C)cccc2C)cc2c1B3c1cc3c(cc1N2c1c(C)cccc1C)C(c1ccccc1)(c1ccccc1)c1ccccc1-3",
+        "bit": 146,
+        "contribution_ev": -0.12107416872905281,
+        "query_occurrences": 1,
+        "query_sparse_ids": "3798139026",
+        "query_atom_radii": "3798139026:63:1",
+        "training_sparse_ids": "3798139026",
+        "training_sparse_id_count": 1,
+        "query_ids_seen_in_training": 1,
+        "folded_bit_ambiguous_in_query_or_training": 0
+      }
+    },
+    {
+      "case": "new_miss",
+      "label": "New adaptive interval miss",
+      "canonical_smiles": "CC(C)(C)c1ccc2c(c1)c1cc(C(C)(C)C)ccc1n2-c1cc(C(=O)c2ccccn2)cc(-n2c3ccc(C(C)(C)C)cc3c3cc(C(C)(C)C)ccc32)c1",
+      "evaluation_fold": 5,
+      "calibration_fold": 1,
+      "record_ids": [
+        "574"
+      ],
+      "measurement_dois": [
+        "10.1039/c7tc00457e"
+      ],
+      "measured_ev": [
+        2.509801619433198
+      ],
+      "predicted_ev": 3.128477485466511,
+      "mae_ev": 0.6186758660333131,
+      "max_residual_ev": 0.6186758660333131,
+      "fixed_interval_ev": [
+        2.4000466710261694,
+        3.856908299906853
+      ],
+      "adaptive_interval_ev": [
+        2.5888991043995913,
+        3.668055866533431
+      ],
+      "fixed_covers_all_measurements": true,
+      "adaptive_covers_all_measurements": false,
+      "nearest_training_smiles": "CC(C)(C)c1ccc2c(c1)c1cc(C(C)(C)C)ccc1n2-c1ccc(-c2nc3c4cccnc4c4ncccc4c3nc2-c2ccc(-n3c4ccc(C(C)(C)C)cc4c4cc(C(C)(C)C)ccc43)cc2)cc1",
+      "nearest_training_tanimoto": 0.5555555555555556,
+      "intercept_ev": 3.0081286916263323,
+      "sum_active_contributions_ev": 0.12034879384017906,
+      "reconstructed_ev": 3.1284774854665116,
+      "active_bits": 42,
+      "ambiguous_active_bits": 19,
+      "top_positive": {
+        "case": "new_miss",
+        "evaluation_fold": 5,
+        "canonical_smiles": "CC(C)(C)c1ccc2c(c1)c1cc(C(C)(C)C)ccc1n2-c1cc(C(=O)c2ccccn2)cc(-n2c3ccc(C(C)(C)C)cc3c3cc(C(C)(C)C)ccc32)c1",
+        "bit": 199,
+        "contribution_ev": 0.12157134021280178,
+        "query_occurrences": 2,
+        "query_sparse_ids": "1945534663",
+        "query_atom_radii": "1945534663:21:2|1945534663:33:2",
+        "training_sparse_ids": "1945534663",
+        "training_sparse_id_count": 1,
+        "query_ids_seen_in_training": 1,
+        "folded_bit_ambiguous_in_query_or_training": 0
+      },
+      "top_negative": {
+        "case": "new_miss",
+        "evaluation_fold": 5,
+        "canonical_smiles": "CC(C)(C)c1ccc2c(c1)c1cc(C(C)(C)C)ccc1n2-c1cc(C(=O)c2ccccn2)cc(-n2c3ccc(C(C)(C)C)cc3c3cc(C(C)(C)C)ccc32)c1",
+        "bit": 935,
+        "contribution_ev": -0.12884383929400456,
+        "query_occurrences": 2,
+        "query_sparse_ids": "2092489639",
+        "query_atom_radii": "2092489639:20:0|2092489639:34:0",
+        "training_sparse_ids": "2092489639",
+        "training_sparse_id_count": 1,
+        "query_ids_seen_in_training": 1,
+        "folded_bit_ambiguous_in_query_or_training": 0
+      }
+    },
+    {
+      "case": "persistent",
+      "label": "Missed by both intervals",
+      "canonical_smiles": "N#Cc1cccc(-c2cccc(-n3c4ccccc4c4ccccc43)c2)c1-c1cccc2c1oc1ccccc12",
+      "evaluation_fold": 1,
+      "calibration_fold": 2,
+      "record_ids": [
+        "284"
+      ],
+      "measurement_dois": [
+        "10.1016/j.synthmet.2024.117551"
+      ],
+      "measured_ev": [
+        3.406159340659341
+      ],
+      "predicted_ev": 2.4473290995495076,
+      "mae_ev": 0.9588302411098333,
+      "max_residual_ev": 0.9588302411098333,
+      "fixed_interval_ev": [
+        1.9305711788889037,
+        2.9640870202101115
+      ],
+      "adaptive_interval_ev": [
+        1.9190903636179804,
+        2.975567835481035
+      ],
+      "fixed_covers_all_measurements": false,
+      "adaptive_covers_all_measurements": false,
+      "nearest_training_smiles": "N#Cc1cccc(-c2nc(-c3cccc(C#N)c3-n3c4ccccc4c4ccccc43)nc(-c3cccc(C#N)c3-n3c4ccccc4c4ccccc43)n2)c1-n1c2ccccc2c2ccccc21",
+      "nearest_training_tanimoto": 0.40350877192982454,
+      "intercept_ev": 2.895177595347037,
+      "sum_active_contributions_ev": -0.44784849579752944,
+      "reconstructed_ev": 2.4473290995495076,
+      "active_bits": 47,
+      "ambiguous_active_bits": 15,
+      "top_positive": {
+        "case": "persistent",
+        "evaluation_fold": 1,
+        "canonical_smiles": "N#Cc1cccc(-c2cccc(-n3c4ccccc4c4ccccc43)c2)c1-c1cccc2c1oc1ccccc12",
+        "bit": 1039,
+        "contribution_ev": 0.09109663024639524,
+        "query_occurrences": 3,
+        "query_sparse_ids": "3692055567",
+        "query_atom_radii": "3692055567:4:2|3692055567:9:2|3692055567:29:2",
+        "training_sparse_ids": "2240437263|3117292559|3692055567",
+        "training_sparse_id_count": 3,
+        "query_ids_seen_in_training": 1,
+        "folded_bit_ambiguous_in_query_or_training": 1
+      },
+      "top_negative": {
+        "case": "persistent",
+        "evaluation_fold": 1,
+        "canonical_smiles": "N#Cc1cccc(-c2cccc(-n3c4ccccc4c4ccccc43)c2)c1-c1cccc2c1oc1ccccc12",
+        "bit": 1357,
+        "contribution_ev": -0.15521810020336244,
+        "query_occurrences": 4,
+        "query_sparse_ids": "3983062349",
+        "query_atom_radii": "3983062349:18:1|3983062349:19:1|3983062349:31:1|3983062349:39:1",
+        "training_sparse_ids": "3983062349",
+        "training_sparse_id_count": 1,
+        "query_ids_seen_in_training": 1,
+        "folded_bit_ambiguous_in_query_or_training": 0
+      }
+    }
+  ]
+}

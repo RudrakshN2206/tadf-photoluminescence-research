@@ -1,0 +1,69 @@
+{
+  "protocol": "compound-role-protocol-008",
+  "input_sha256": {
+    "published_records.csv": "afdf197e3a0f2d3e5df0aeca3ed985f28ceb22dac2b75b9f8b84c09e1b7961f8",
+    "membership.csv": "0148f4c591d6f6661948303b0dc9ae269f5a4b68fae86cc5cef50a8ba39c9cd7",
+    "compound_role_evidence.tsv": "c389043679ed2affb653a6154e039ec5659720de91625d7b4e25a4c9f66d47de",
+    "molecule_folds.csv": "54049ccd93f61c836f191bd200f65c20c09bdb1d5ecacfaa6b2728c6e8925b2f",
+    "crossref-development-008.json": "bb0e2f0d289a11b78e537e4e83c53aeed89ebc77215cafd4b61b95e896e29de1"
+  },
+  "development": {
+    "records": 321,
+    "unique_molecules": 312,
+    "verified_records": 125,
+    "verified_molecules": 118
+  },
+  "publication_count": 182,
+  "metadata_status": {
+    "ok": 182
+  },
+  "abstracts_with_metadata_n": 111,
+  "flagged_publications_n": 32,
+  "flagged_publications_with_unresolved_verified_records": 12,
+  "unresolved_verified_records_in_flagged_publications": 16,
+  "records_in_flagged_publications": 49,
+  "verified_records_in_flagged_publications": 26,
+  "role_supported_publications_n": 21,
+  "by_role": {
+    "TADF emitter": {
+      "records": 33,
+      "unique_molecules": 29,
+      "verified_records": 29,
+      "verified_molecules": 25
+    },
+    "OLED host": {
+      "records": 4,
+      "unique_molecules": 4,
+      "verified_records": 2,
+      "verified_molecules": 2
+    },
+    "other documented role": {
+      "records": 1,
+      "unique_molecules": 1,
+      "verified_records": 1,
+      "verified_molecules": 1
+    },
+    "unresolved": {
+      "records": 283,
+      "unique_molecules": 279,
+      "verified_records": 93,
+      "verified_molecules": 91
+    }
+  },
+  "verified_emitter_molecules_by_frozen_fold": {
+    "publication_only": {
+      "1": 9,
+      "2": 4,
+      "3": 6,
+      "4": 2,
+      "5": 4
+    },
+    "publication_similarity_065": {
+      "1": 5,
+      "2": 3,
+      "3": 10,
+      "4": 2,
+      "5": 5
+    }
+  }
+}

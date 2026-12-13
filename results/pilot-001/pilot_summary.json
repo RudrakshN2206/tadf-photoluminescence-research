@@ -1,0 +1,129 @@
+{
+  "csv_sha256": "b1c66d73c2a551ed5a09a6a48ae65b951ac150615082c631af9717709a688baf",
+  "versions": {
+    "rdkit": "2025.09.6",
+    "scikit_learn": "1.9.1",
+    "numpy": "2.5.5"
+  },
+  "source_rows": 643,
+  "valid_source_rows": 643,
+  "unique_canonical_molecules": 593,
+  "exact_structure_solvent_energy_duplicates": 4,
+  "solvent_counts_by_smiles": {
+    "Cc1ccccc1": 452,
+    "C1CCOC1": 79,
+    "ClCCl": 70,
+    "ClC(Cl)Cl": 14,
+    "CCCCCC": 8,
+    "C1CCCCC1": 7,
+    "CC#N": 4,
+    "CN(C)C=O": 2,
+    "CC1CCCO1": 2,
+    "CS(C)=O": 2,
+    "CC1CCCCC1": 2,
+    "CO": 1
+  },
+  "toluene_source_rows": 452,
+  "toluene_unique_molecules": 437,
+  "toluene_molecules_with_multiple_distinct_measurements": 11,
+  "toluene_scaffolds": 385,
+  "largest_toluene_scaffold_group": 7,
+  "toluene_molecule_average_energy_ev": {
+    "min": 1.642174834437086,
+    "max": 3.886652037617555
+  },
+  "metrics": {
+    "random_molecule": {
+      "folds": [
+        {
+          "fold": 1,
+          "train_molecules": 349,
+          "test_molecules": 88,
+          "shared_scaffolds": 12
+        },
+        {
+          "fold": 2,
+          "train_molecules": 349,
+          "test_molecules": 88,
+          "shared_scaffolds": 9
+        },
+        {
+          "fold": 3,
+          "train_molecules": 350,
+          "test_molecules": 87,
+          "shared_scaffolds": 14
+        },
+        {
+          "fold": 4,
+          "train_molecules": 350,
+          "test_molecules": 87,
+          "shared_scaffolds": 14
+        },
+        {
+          "fold": 5,
+          "train_molecules": 350,
+          "test_molecules": 87,
+          "shared_scaffolds": 10
+        }
+      ],
+      "pooled_out_of_fold": {
+        "median": {
+          "mae_ev": 0.3113681661320314,
+          "rmse_ev": 0.38078148144488233,
+          "r2": -0.013826064383170467
+        },
+        "morgan_ridge": {
+          "mae_ev": 0.16271212058450726,
+          "rmse_ev": 0.22053897005436096,
+          "r2": 0.6599188989822103
+        }
+      }
+    },
+    "held_out_scaffold": {
+      "folds": [
+        {
+          "fold": 1,
+          "train_molecules": 349,
+          "test_molecules": 88,
+          "shared_scaffolds": 0
+        },
+        {
+          "fold": 2,
+          "train_molecules": 349,
+          "test_molecules": 88,
+          "shared_scaffolds": 0
+        },
+        {
+          "fold": 3,
+          "train_molecules": 350,
+          "test_molecules": 87,
+          "shared_scaffolds": 0
+        },
+        {
+          "fold": 4,
+          "train_molecules": 350,
+          "test_molecules": 87,
+          "shared_scaffolds": 0
+        },
+        {
+          "fold": 5,
+          "train_molecules": 350,
+          "test_molecules": 87,
+          "shared_scaffolds": 0
+        }
+      ],
+      "pooled_out_of_fold": {
+        "median": {
+          "mae_ev": 0.30912483212164404,
+          "rmse_ev": 0.37878681472058856,
+          "r2": -0.0032323322866965043
+        },
+        "morgan_ridge": {
+          "mae_ev": 0.15864743855497235,
+          "rmse_ev": 0.21537180441476636,
+          "r2": 0.6756682187633622
+        }
+      }
+    }
+  }
+}

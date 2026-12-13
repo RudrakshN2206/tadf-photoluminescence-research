@@ -1,0 +1,183 @@
+measurement_doi,metadata_status,title,abstract_available,title_cues,abstract_cues,mixed_role_screen,records,verified_records,role_confirmed_records,unresolved_verified_records
+10.1002/chem.201805323,ok,"Synthesis of Linear and V‐Shaped Carbazolyl‐Substituted Pyridine‐3,5‐dicarbonitriles Exhibiting Efficient Bipolar Charge Transport and E‐Type Fluorescence",1,,host|emitter,1,3,3,0,3
+10.1002/adfm.201302907,ok,Bisanthracene‐Based Donor–Acceptor‐type Light‐Emitting Dopants: Highly Efficient Deep‐Blue Emission in Organic Light‐Emitting Devices,1,dopant,host,1,2,2,0,2
+10.1039/d3tc02824k,ok,Optimizing the horizontal dipole orientation and dipole–dipole interaction of thermally activated delayed fluorescence emitters for high efficiency and low roll-off red OLEDs,1,emitter,host,1,2,2,0,2
+10.1039/c9tc03808f,ok,Multifunctional applications of triazine/carbazole hybrid thermally activated delayed fluorescence emitters in organic light emitting diodes,1,emitter,host|dopant|emitter,1,2,1,0,1
+10.1002/adfm.202411957,ok,Simultaneously Improving Radiative Decay and Reverse Intersystem Crossing in Space‐Confined Through‐Space Charge‐Transfer (TSCT) Emitter by Strong Intermolecular TSCT Enabled by a Planar Donor,1,emitter,sensitizer|hyperfluorescence|emitter,1,1,1,0,1
+10.1016/j.dyepig.2023.111250,ok,Steric modulation of thermally activated delayed fluorescence-type host for high quantum efficiency in blue phosphorescent organic light-emitting diodes,0,host,,1,1,1,0,1
+10.1016/j.dyepig.2024.112118,ok,"Effective exciplex host for solution-processed narrowband blue TADF-OLEDs using a 9-(dibenzo[b,d]thiophen-2-yl)-9H-carbazole analogue with an adamantane substituent",0,host|exciplex,,1,1,1,0,1
+10.1039/c5tc00779h,ok,Simultaneous harvesting of triplet excitons in OLEDs by both guest and host materials with an intramolecular charge-transfer feature via triplet–triplet annihilation,1,host,host,1,1,1,0,1
+10.1039/c9tc05917b,ok,"Phenothiazine dioxide-containing derivatives as efficient hosts for blue, green and yellow thermally activated delayed fluorescence OLEDs",1,host,host,1,1,1,0,1
+10.1039/d3tc02860g,ok,"Multifunctional properties of D–A luminophores based on acenaphtopyrido[2,3- b ]pyrazine core: photophysics, photochemistry, and efficient solution-processed OLEDs",1,,sensitizer|emitter,1,1,1,0,1
+10.1039/d3tc03395c,ok,"Developing versatile dendrimer host materials for solution-processed phosphorescence, TADF and multi-resonance narrow-band OLEDs",1,host,host,1,1,1,0,1
+10.1039/d4qm00779d,ok,Highly efficient top-emitting green phosphorescent OLEDs with a narrow band and slow efficiency roll-off for high-definition displays,1,,host,1,1,1,0,1
+10.1016/j.orgel.2022.106450,ok,Phenylpyridine and carbazole based host materials for highly efficient blue TADF OLEDs,0,host,,1,3,0,2,0
+10.1016/j.synthmet.2024.117551,ok,Rational design of blue TADF host of various polarity according to cyano- group applicable to blue thermally activated delayed fluorescence emitter,0,host|emitter,,1,3,3,3,0
+10.1039/c9tc03334c,ok,Spatial separation of a TADF sensitizer and fluorescent emitter with a core-dendron system to block the energy loss in deep blue organic light-emitting diodes,1,sensitizer|emitter,sensitizer|emitter,1,3,0,0,0
+10.1039/d0tc00039f,ok,A strategy to construct multifunctional TADF materials for deep blue and high efficiency yellow fluorescent devices,1,,host|sensitizer,1,3,0,0,0
+10.1016/j.cej.2024.158323,ok,Thermally activated delayed fluorescence sensitizer for high Förster energy transfer efficiency in blue hyper-fluorescent organic light-emitting diodes,0,sensitizer|hyperfluorescence,,1,2,0,0,0
+10.1016/j.dyepig.2023.111858,ok,A peripheral modification strategy for high performance multi-resonance TADF emitters to construct sensitized OLEDs,0,sensitizer|emitter,,1,2,0,0,0
+10.1039/d1tc03849d,ok,High performance non-doped green organic light emitting diodes via delayed fluorescence,1,,sensitizer|hyperfluorescence|dopant,1,2,0,0,0
+10.1039/d2nj04063h,ok,New strategy for developing deep blue TADF materials with narrow emission and CIE y < 0.06 employing host materials as donors,1,host,,1,2,2,2,0
+10.1002/adfm.202105805,ok,Achieving Narrow FWHM and High EQE Over 38% in Blue OLEDs Using Rigid Heteroatom‐Based Deep Blue TADF Sensitized Host,1,host|sensitizer,host|sensitizer|hyperfluorescence|dopant|emitter,1,1,1,1,0
+10.1002/adom.201700145,ok,"A Red Fluorescent Emitter with a Simultaneous Hybrid Local and Charge Transfer Excited State and Aggregation‐Induced Emission for High‐Efficiency, Low Efficiency Roll‐Off OLEDs",1,emitter,host|emitter,1,1,1,1,0
+10.1002/adom.202100970,ok,Self‐Host Thermally Activated Delayed Fluorescence Material with Aggregation‐Induced Emission Character: Multi‐Functional Applications in OLEDs,1,host,host|emitter,1,1,1,1,0
+10.1002/anie.202016089,ok,Highly Efficient Near‐Infrared Electrofluorescence from a Thermally Activated Delayed Fluorescence Molecule,1,,sensitizer|emitter,1,1,1,1,0
+10.1016/j.dyepig.2019.04.014,ok,2D-σ-2A type cruciform host material with silane core for highly efficient solution-processable green thermally activated delayed fluorescence organic light emitting diodes,0,host,,1,1,0,1,0
+10.1016/j.mtener.2021.100818,ok,High-performance red and white organic light-emitting diodes based on a novel red thermally activated delayed fluorescence emitter in an exciplex matrix,0,exciplex|emitter,,1,1,0,0,0
+10.1039/c8ra10658d,ok,Low energy consumption phosphorescent organic light-emitting diodes using phenyl anthracenone derivatives as the host featuring bipolar and thermally activated delayed fluorescence,1,host,host,1,1,0,0,0
+10.1039/c8sc05456h,ok,Design of efficient thermally activated delayed fluorescence blue host for high performance solution-processed hybrid white organic light emitting diodes,1,host,host,1,1,0,0,0
+10.1039/c8tc02050g,ok,Blue-shifted emission color and high quantum efficiency in solution-processed blue thermally activated delayed fluorescence organic light-emitting diodes using an intermolecular interaction suppressing host decorated with blocking groups,1,host,host,1,1,0,0,0
+10.1039/d0tc04959j,ok,Constructing host-σ-guest structures to optimize the efficiency of non-doped solution-processed OLEDs,1,host,host|emitter,1,1,1,1,0
+10.1039/d4mh00400k,ok,Intramolecular exciplex featuring a bis-sp 3 C-locked acceptor–donor–acceptor sandwich,1,exciplex,exciplex|emitter,1,1,0,0,0
+10.1039/d4tc00288a,ok,"Novel blue multiresonance thermally activated delayed fluorescence host materials, including Ge-based bulky groups",1,host,host|emitter,1,1,0,0,0
+10.1002/adfm.201802031,ok,High‐Performance Dibenzoheteraborin‐Based Thermally Activated Delayed Fluorescence Emitters: Molecular Architectonics for Concurrently Achieving Narrowband Emission and Efficient Triplet–Singlet Spin Conversion,1,emitter,emitter,0,3,3,0,3
+10.1016/j.cej.2020.127591,ok,Enhancing spin-orbital coupling in deep-blue/blue TADF emitters by minimizing the distance from the heteroatoms in donors to acceptors,0,emitter,,0,3,3,0,3
+10.1016/j.cej.2024.149692,ok,"Dual fluorescence induced thermally activated delayed fluorescence materials based on 2,4-Diphenylthieno[3,2-d]pyrimidine with an efficient single-molecular white electroluminescence",0,,,0,3,3,1,2
+10.1002/adma.202003885,ok,Highly Efficient Thermally Activated Delayed Fluorescence via an Unconjugated Donor–Acceptor System Realizing EQE of Over 30%,1,,emitter,0,2,2,0,2
+10.1002/adom.201900727,ok,Multifunctional Thermally Activated Delayed Fluorescence Emitters and Insight into Multicolor‐Mechanochromism Promoted by Weak Intra‐ and Intermolecular Interactions,1,emitter,emitter,0,2,2,0,2
+10.1016/j.cej.2020.127418,ok,Triptycene-imbedded thermally activated delayed fluorescence emitters with excellent film morphologies for applications in efficient nondoped and doped organic light-emitting devices,0,emitter,,0,2,2,0,2
+10.1016/j.dyepig.2022.110634,ok,"Dipyrido[3,2-a:2′,3′-c]phenazine acceptor based thermally activated delayed fluorescence emitters",0,emitter,,0,2,2,0,2
+10.1016/j.jphotochem.2024.115922,ok,Thermally activated delayed fluorescence dyes featuring an intramolecular-locked azaryl ketone acceptor for electroluminescence application,0,,,0,2,2,0,2
+10.1039/c9tc02467k,ok,Rational design of thermally activated delayed fluorescence emitters with aggregation-induced emission employing combined charge transfer pathways for fabricating efficient non-doped OLEDs,1,emitter,emitter,0,2,2,0,2
+10.1039/c9tc03582f,ok,High-efficiency pure blue thermally activated delayed fluorescence emitters with a preferentially horizontal emitting dipole orientation via a spiro-linked double D–A molecular architecture,1,emitter,emitter,0,2,2,0,2
+10.1039/d1ma00738f,ok,Electron-withdrawing group modified carbazolophane donors for deep blue thermally activated delayed fluorescence OLEDs,1,,,0,2,2,0,2
+10.1039/d1tc04933j,ok,Ester-functionalized thermally activated delayed fluorescence materials,1,,,0,2,2,0,2
+10.1039/d2tc03448d,ok,Accelerating PLQY and RISC rates in deep-blue TADF materials with the acridin-9(10 H )-one acceptor by tuning the peripheral groups on carbazole donors,1,,,0,2,2,0,2
+10.1039/d3qo01542d,ok,Twisted organic TADF triads based on a diindolocarbazole donor for efficient photoisomerization of stilbene and photo-arylation of heteroarenes,1,,,0,2,2,0,2
+10.1039/d4tc00801d,ok,"Pyrazino[2,3- f ][1,10]phenanthroline-based color-tunable thermally activated delayed fluorescence emitters with AIE characteristics for high-efficiency organic light-emitting diodes",1,emitter,emitter,0,2,2,0,2
+10.1039/d0nj00905a,ok,A donor design strategy for triazine-carbazole blue thermally activated delayed fluorescence materials,1,,emitter,0,5,1,0,1
+10.1016/j.dyepig.2023.111568,ok,"Rational design of dibenzo[a,c]phenazine-derived isomeric thermally activated delayed fluorescence luminophores for efficient orange-red organic light-emitting diodes",0,,,0,4,1,0,1
+10.1016/j.dyepig.2024.112233,ok,Fine tuning of excited states by trifluoromethylphenyl for blue-shifted color and enhanced EQEs in thermally activated delayed fluorescence emitters,0,emitter,,0,3,1,0,1
+10.1039/d0sc05631f,ok,Using fluorene to lock electronically active moieties in thermally activated delayed fluorescence emitters for high-performance non-doped organic light-emitting diodes with suppressed roll-off,1,emitter,emitter,0,3,1,0,1
+10.1016/j.jlumin.2021.118473,ok,Tuning of HOMO-LUMO localization for achieving thermally activated delayed fluorescence,0,,,0,2,1,0,1
+10.1039/c9tc04418c,ok,Highly efficient electroluminescence from evaporation- and solution-processable orange–red thermally activated delayed fluorescence emitters,1,emitter,emitter,0,2,1,0,1
+10.1002/adfm.201606384,ok,Naphthothiadiazole‐Based Near‐Infrared Emitter with a Photoluminescence Quantum Yield of 60% in Neat Film and External Quantum Efficiencies of up to 3.9% in Nondoped OLEDs,1,emitter,emitter,0,1,1,0,1
+10.1002/adfm.201908839,ok,A Red Thermally Activated Delayed Fluorescence Emitter Simultaneously Having High Photoluminescence Quantum Efficiency and Preferentially Horizontal Emitting Dipole Orientation,1,emitter,emitter,0,1,1,0,1
+10.1002/adfm.202420489,ok,Stepwise Planarizing Geometries of D–A Type Red Thermally Activated Delayed Fluorescence Molecules in Condensed States Toward High‐Efficiency Red/NIR OLEDs,1,,dopant|emitter,0,1,1,0,1
+10.1002/adma.202200537,ok,Deep‐Blue OLEDs with Rec.2020 Blue Gamut Compliance and EQE Over 22% Achieved by Conformation Engineering,1,,emitter,0,1,1,0,1
+10.1002/adma.202307725,ok,An A‐D‐A‐Type Thermally Activated Delayed Fluorescence Emitter with Intrinsic Yellow Emission Realizing Record‐High Red/NIR OLEDs upon Modulating Intermolecular Aggregations,1,emitter,emitter,0,1,1,0,1
+10.1002/adma.202408816,ok,Enhancing Spin–Orbit Coupling in an Indolocarbazole Multiresonance Emitter by a Sulfur‐Containing Peripheral Substituent for a Fast Reverse Intersystem Crossing,1,emitter,emitter,0,1,1,0,1
+10.1002/adom.201600304,ok,Tailoring Optoelectronic Properties of Phenanthroline‐Based Thermally Activated Delayed Fluorescence Emitters through Isomer Engineering,1,emitter,emitter,0,1,1,0,1
+10.1002/adom.201700334,ok,Introduction of Twisted Backbone: A New Strategy to Achieve Efficient Blue Fluorescence Emitter with Delayed Emission,1,emitter,emitter,0,1,1,0,1
+10.1002/adom.201801071,ok,Incorporating Thermally Activated Delayed Fluorescence into Mechanochromic Luminescent Emitters: High‐Performance Solution‐Processed Yellow Organic Light Emitting Diodes,1,emitter,,0,1,1,0,1
+10.1002/adom.202001027,ok,An Effective Design Strategy for Robust Aggregation‐Induced Delayed Fluorescence Luminogens to Improve Efficiency Stability of Nondoped and Doped OLEDs,1,,,0,1,1,0,1
+10.1002/adom.202300368,ok,A Donor‐ π ‐Acceptor Type Red Thermally Activated Delayed Fluorescence Emitter Featuring Spiro as the Bridge Exhibiting Aggregation‐Induced Emission Activity and Outstanding Efficiencies in Organic Light‐Emitting Diodes,1,emitter,emitter,0,1,1,0,1
+10.1002/ange.201906575,ok,Red/Near‐Infrared Thermally Activated Delayed Fluorescence OLEDs with Near 100 % Internal Quantum Efficiency,1,,emitter,0,1,1,0,1
+10.1002/chem.202401250,ok,Structure Engineering of Acridine Donor to Optimize Color Purity of Blue Thermally Activated Delayed Fluorescence Emitters,1,emitter,emitter,0,1,1,0,1
+10.1002/ejoc.201900189,ok,Synthesis and Photophysical Studies of Dibenzophosphole Oxides with D–A–D Triad Structures,1,,emitter,0,1,1,0,1
+10.1016/j.cej.2020.126173,ok,Regulating the photophysical properties of highly twisted TADF emitters by concurrent through-space/-bond charge transfer,0,emitter,,0,1,1,0,1
+10.1016/j.cej.2021.133078,ok,Molecular engineering by σ-linkers enables delayed fluorescence emitters for high-efficiency sky-blue solution-processed OLEDs,0,emitter,,0,1,1,0,1
+10.1016/j.cej.2021.133249,ok,Multifunctional luminophores with dual emitting cores: TADF emitters with AIE properties for efficient solution- and evaporation-processed doped and non-doped OLEDs,0,emitter,,0,1,1,0,1
+10.1016/j.cej.2022.139201,ok,Planar D-σ-A type thermally activated delayed fluorescence material with Intra- and intermolecular charge transfer characteristics,0,,,0,1,1,0,1
+10.1016/j.cej.2023.146897,ok,Molecular design strategies for the highly efficient vacuum and solution-processable long wavelength thermally activated delayed fluorescence emitters,0,emitter,,0,1,1,0,1
+10.1016/j.dyepig.2020.108781,ok,Donor engineering for diphenylsulfone derivatives with both thermally activated delayed fluorescence and aggregation-induced emission properties,0,,,0,1,1,0,1
+10.1016/j.dyepig.2022.110373,ok,Pyrimidine-based thermally activated delayed fluorescent materials with unique asymmetry for highly-efficient organic light-emitting diodes,0,,,0,1,1,0,1
+10.1016/j.dyepig.2023.111515,ok,Highly rigid polycyclic acceptors by incorporating quinoxaline and naphthalimideacridine towards red TADF emitters,0,emitter,,0,1,1,0,1
+10.1016/j.orgel.2017.06.034,ok,Near-infrared thermally activated delayed fluorescent dendrimers for the efficient non-doped solution-processed organic light-emitting diodes,0,,,0,1,1,0,1
+10.1016/j.orgel.2019.105550,ok,From sky blue to orange red: Accomplishment of single-emitter full-color electroluminescence via manipulating intermolecular π-π interactions,0,emitter,,0,1,1,0,1
+10.1016/j.orgel.2021.106245,ok,Novel D-σ-A type thermally activated delayed fluorescence emitters with C–S σ bond for the orange-red OLEDs,0,emitter,,0,1,1,0,1
+10.1016/j.orgel.2023.106795,ok,Carbazole-based thermally activated delayed fluorescent emitters for efficient pure blue organic light-emitting diodes,0,emitter,,0,1,1,0,1
+10.1039/c5cc00307e,ok,High efficiency pure blue thermally activated delayed fluorescence molecules having 10H-phenoxaborin and acridan units,1,,,0,1,1,0,1
+10.1039/c9tc00346k,ok,Naphthyridine-based emitters simultaneously exhibiting thermally activated delayed fluorescence and aggregation-induced emission for highly efficient non-doped fluorescent OLEDs,1,emitter,emitter,0,1,1,0,1
+10.1039/c9tc06497d,ok,Boron-containing D–A–A type TADF materials with tiny singlet–triplet energy splittings and high photoluminescence quantum yields for highly efficient OLEDs with low efficiency roll-offs,1,,,0,1,1,0,1
+10.1039/d0ra01925a,ok,"Fused tetracyclic tris[1,2,4]triazolo[1,3,5]triazine as a novel rigid electron acceptor for efficient thermally activated delayed fluorescence emitters",1,emitter,emitter,0,1,1,0,1
+10.1039/d0tc05395c,ok,Efficient and stable deep blue thermally activated delayed fluorescent molecules based on a bipyridine acceptor core,1,,emitter,0,1,1,0,1
+10.1039/d2sc06335b,ok,Isomeric thermally activated delayed fluorescence emitters for highly efficient organic light-emitting diodes,1,emitter,emitter,0,1,1,0,1
+10.1039/d3mh01850d,ok,Anthracene derivatives with strong spin–orbit coupling and efficient high-lying reverse intersystem crossing beyond the El-Sayed rule,1,,,0,1,1,0,1
+10.1039/d3sc06989c,ok,Achieving efficient and stable blue thermally activated delayed fluorescence organic light-emitting diodes based on four-coordinate fluoroboron emitters by simple substitution molecular engineering,1,emitter,emitter,0,1,1,0,1
+10.1039/d3tc00499f,ok,Achieving high-performance narrowband blue MR-TADF emitters by suppressing isomer formation and extending π-conjugate skeletons,1,emitter,emitter,0,1,1,0,1
+10.1039/d3tc04292h,ok,Evaluation of acenes as potential acceptors in thermally activated delayed fluorescence emitters and the promise of a phenoxazine–naphthalene emitter for OLEDs,1,emitter,emitter,0,1,1,0,1
+10.1039/d4nr03955f,ok,Pendant engineering in multiple-resonance thermally activated delayed fluorescence to yield charge-transfer and locally excited-state characteristics,1,,emitter,0,1,1,0,1
+10.1039/d4sc02351j,ok,Elevating the upconversion performance of a multiple resonance thermally activated delayed fluorescence emitter via an embedded azepine approach,1,emitter,,0,1,1,0,1
+10.1039/d4tc00606b,ok,"Multifunctional tris(triazolo)triazine-based emitter with dual-TADF, RTP, AIEE and AIDF properties",1,emitter,emitter,0,1,1,0,1
+10.1016/j.dyepig.2016.12.037,ok,Highly efficient and color tunable thermally activated delayed fluorescent emitters and their applications for the solution-processed OLEDs,0,emitter,,0,4,0,0,0
+10.1016/j.dyepig.2019.107957,ok,"Multi-substituted dibenzo[a,c]phenazine derivatives as solution-processable thermally activated delayed fluorescence materials for orange–red organic light-emitting diodes",0,,,0,4,0,0,0
+10.1016/j.dyepig.2021.109580,ok,Efficiency enhancement in orange red thermally activated delayed fluorescence OLEDs by using a rigid di-indolocarbazole donor moiety,0,,,0,4,3,4,0
+10.1016/j.dyepig.2023.111104,ok,Performance enhancement in thermally activated delayed fluorescence emitters by multi-fold layout,0,emitter,,0,4,0,0,0
+10.1039/d0tc01995j,ok,"Isomerization enhanced quantum yield of dibenzo[ a,c ]phenazine-based thermally activated delayed fluorescence emitters for highly efficient orange OLEDs",1,emitter,emitter,0,4,2,4,0
+10.1039/d4tc03503h,ok,Narrow emission band ultraviolet/deep-blue thermally activated delayed fluorescence emitters modified with carbazole/carboline as a donor,1,emitter,emitter,0,4,0,0,0
+10.1016/j.cej.2022.141061,ok,Asymmetric intramolecular charge transfer enables highly efficient red thermally activated delayed fluorescent emitters,0,emitter,,0,3,0,0,0
+10.1016/j.dyepig.2017.02.035,ok,Tuning the emission from local excited-state to charge-transfer state transition in quinoxaline-based butterfly-shaped molecules: Efficient orange OLEDs based on thermally activated delayed fluorescence emitter,0,emitter,,0,3,0,0,0
+10.1016/j.dyepig.2019.03.016,ok,Enhancing performance for blue TADF emitters by introducing intramolecular CH⋯N hydrogen bonding between donor and acceptor,0,emitter,,0,3,0,0,0
+10.1016/j.dyepig.2020.108485,ok,Rigid indolocarbazole donor moiety for highly efficient thermally activated delayed fluorescent device,0,,,0,3,0,0,0
+10.1016/j.dyepig.2020.108521,ok,A simple strategy to achieve efficient thermally activated delayed fluorescent emitters via enhancing electron donating ability of donors,0,emitter,,0,3,0,0,0
+10.1016/j.dyepig.2021.109208,ok,Adjusting the photophysical properties of AIE-active TADF emitters from through-bond to through-space charge transfer for high-performance solution-processed OLEDs,0,emitter,,0,3,0,0,0
+10.1016/j.dyepig.2022.110430,ok,tert-Butyltriazine-Diphenylaminocarbazole based TADF materials: π-Bridge modification for enhanced kRISC and efficiency stability,0,,,0,3,0,0,0
+10.1016/j.orgel.2021.106275,ok,"A periphery cladding strategy to improve the performance of narrowband emitters, achieving deep-blue OLEDs with CIEy < 0.08 and external quantum efficiency approaching 20%",0,emitter,,0,3,0,0,0
+10.1039/c8tc01698d,ok,"Emitters with a pyridine-3,5-dicarbonitrile core and short delayed fluorescence lifetimes of about 1.5 μs: orange-red TADF-based OLEDs with very slow efficiency roll-offs at high luminance",1,emitter,,0,3,0,0,0
+10.1039/c9tc05892c,ok,Rational design of efficient orange-red to red thermally activated delayed fluorescence emitters for OLEDs with external quantum efficiency of up to 26.0% and reduced efficiency roll-off,1,emitter,emitter,0,3,0,0,0
+10.1039/d1ma00181g,ok,A 9-fluorenyl substitution strategy for aromatic-imide-based TADF emitters towards efficient and stable sky blue OLEDs with nearly 30% external quantum efficiency,1,emitter,emitter,0,3,0,0,0
+10.1039/d2tc00212d,ok,Efficient thermally activated delayed fluorescence emitters based on a parallelly aligned bi-spiro-acridine donor,1,emitter,emitter,0,3,0,0,0
+10.1039/d2tc04403j,ok,Quinoxaline-based thermally activated delayed fluorescence emitters for highly efficient organic light-emitting diodes,1,emitter,emitter,0,3,0,0,0
+10.1039/d3tc01349a,ok,Ultra-deep-blue thermally actrivated delayed fluorescence emitters constructed by carbazole derivatives enable efficient solution-processed OLED with a CIE y of < 0.05,1,emitter,emitter,0,3,0,0,0
+10.1039/d3tc02352d,ok,The influence of nitrogen doping of the acceptor in orange-red thermally activated delayed fluorescence emitters and OLEDs,1,emitter,,0,3,3,3,0
+10.1016/j.cej.2021.128574,ok,High efficiency and extremely low roll-off solution- and vacuum-processed OLEDs based on isophthalonitrile blue TADF emitter,0,emitter,,0,2,0,0,0
+10.1016/j.cej.2021.133221,ok,"The selective regulation of borylation site based on one-shot electrophilic C–H borylation reaction, achieving highly efficient narrowband organic light-emitting diodes",0,,,0,2,0,0,0
+10.1016/j.cej.2022.134934,ok,Creating efficient delayed fluorescence luminogens with acridine-based spiro donors to improve horizontal dipole orientation for high-performance OLEDs,0,,,0,2,0,0,0
+10.1016/j.cej.2022.135775,ok,Controlling the conjugation extension inside acceptors for enhancing reverse intersystem crossing of red thermally activated delayed fluorescence emitters,0,emitter,,0,2,2,2,0
+10.1016/j.dyepig.2017.04.024,ok,Fine-tuning the emissions of highly efficient thermally activated delayed fluorescence emitters with different linking positions of electron-deficient substituent groups,0,emitter,,0,2,2,2,0
+10.1016/j.dyepig.2019.107633,ok,Enhanced efficiency of thermally activated delayed fluorescence emitters by suitable substitution on isonicotinonitrile,0,emitter,,0,2,0,0,0
+10.1016/j.dyepig.2019.107775,ok,Molecular design of highly effective thermally activated delayed fluorescence emitters based on ortho-substituted donor-acceptor-donor pyridinecarbonitrile derivatives and their application for high-performance OLEDs,0,emitter,,0,2,0,0,0
+10.1016/j.dyepig.2019.108179,ok,Benzoylpyridine-based TADF emitters with AIE feature for efficient non-doped OLEDs by both evaporation and solution process,0,emitter,,0,2,2,2,0
+10.1016/j.dyepig.2020.108437,ok,Purine-based thermally activated delayed fluorescence emitters for efficient organic light-emitting diodes,0,emitter,,0,2,0,0,0
+10.1016/j.dyepig.2021.109392,ok,Difluoroboron locking tactic enhances photo- and electroluminescence of TADF emitter,0,emitter,,0,2,0,0,0
+10.1016/j.dyepig.2021.109649,ok,Low efficiency roll-off thermally activated delayed fluorescence emitters for non-doped OLEDs: Substitution effect of thioether and sulfone groups,0,emitter,,0,2,0,0,0
+10.1016/j.dyepig.2023.111125,ok,"Design, synthesis, and electroluminescence of red TADF dyes based on cyanophenanthrene",0,,,0,2,0,0,0
+10.1016/j.dyepig.2023.111200,ok,Improved device efficiency and lifetime of green thermally activated delayed fluorescence materials with multiple donors and cyano substitution,0,,,0,2,0,0,0
+10.1016/j.dyepig.2023.111314,ok,"Modulating optoelectronic properties of red TADF emitters based on acenaphtho[1,2-b]quinoxaline-3,4-dicarbonitrile through isomeric engineering",0,emitter,,0,2,0,0,0
+10.1016/j.dyepig.2024.112417,ok,Dicyanoimidazole-based organic small molecule fluorophores: Synthesis and luminescent properties,0,,,0,2,0,0,0
+10.1016/j.jlumin.2021.118287,ok,"Enhancement of performance of OLEDs using double indolo[3,2-b]indole electron-donors based emitter",0,emitter,,0,2,0,0,0
+10.1016/j.jlumin.2021.118683,ok,"Extremely low efficiency roll-off in vacuum- and solution-processed deep-red/near-infrared OLEDs based on 1,8-naphthalimide TADF emitters",0,emitter,,0,2,0,0,0
+10.1016/j.jlumin.2023.119787,ok,Lifetime evaluation of thermally activated delayed fluorescence materials according to the positions of CN substituents,0,,,0,2,0,0,0
+10.1016/j.jphotochem.2024.116046,ok,Deep blue high-efficiency solution-processed triplet-triplet annihilation organic light-emitting diodes using bis(8-carbazol-N-yl)fluorene- and benzonitrile-modified anthracene/chrysene fluorescent emitters,0,emitter,,0,2,0,0,0
+10.1016/j.molstruc.2024.141023,ok,Efficient thermally activated delayed fluorescence materials based on a quinoxaline-derived electron-acceptor,0,,,0,2,0,0,0
+10.1016/j.optmat.2019.05.040,ok,Blue thermally activated delayed fluorescence emitters based on a constructing strategy with diversed donors and oxadiazole acceptor and their efficient electroluminescent devices,0,emitter,,0,2,0,0,0
+10.1016/j.orgel.2018.04.045,ok,Realizing efficient red thermally activated delayed fluorescence organic light-emitting diodes using phenoxazine/phenothiazine-phenanthrene hybrids,0,,,0,2,0,0,0
+10.1039/c7tc00457e,ok,"Thermally activated delayed fluorescence emitters with a m,m-di-tert-butyl-carbazolyl benzoylpyridine core achieving extremely high blue electroluminescence efficiencies",1,emitter,emitter,0,2,2,2,0
+10.1039/c8tc01656a,ok,Revealing the new potential of an indandione unit for constructing efficient yellow thermally activated delayed fluorescence emitters with short emissive lifetimes,1,emitter,emitter,0,2,0,0,0
+10.1039/c8tc02849d,ok,Designing dual emitting cores for highly efficient thermally activated delayed fluorescent emitters,1,emitter,,0,2,0,0,0
+10.1039/c9nj03184g,ok,Novel yellow thermally activated delayed fluorescence emitters for highly efficient full-TADF WOLEDs with low driving voltages and remarkable color stability,1,emitter,emitter,0,2,0,0,0
+10.1039/c9tc01973a,ok,Tuning the emissive characteristics of TADF emitters by fusing heterocycles with acridine as donors: highly efficient orange to red organic light-emitting diodes with EQE over 20%,1,emitter,emitter,0,2,0,0,0
+10.1039/c9tc02408e,ok,Suppression of benzophenone-induced triplet quenching for enhanced TADF performance,1,,emitter,0,2,0,0,0
+10.1039/c9tc02491c,ok,High efficiency green TADF emitters of acridine donor and triazine acceptor D–A–D structures,1,emitter,emitter,0,2,0,0,0
+10.1039/d0tc00960a,ok,"Color tuning of dibenzo[ a , c ]phenazine-2,7-dicarbonitrile-derived thermally activated delayed fluorescence emitters from yellow to deep-red",1,emitter,emitter,0,2,0,0,0
+10.1039/d0tc02289f,ok,Forcing dimethylacridine crooking to improve the efficiency of orange-red thermally activated delayed fluorescent emitters,1,emitter,,0,2,0,0,0
+10.1039/d0tc03965a,ok,"Intramolecular H-bond design for efficient orange–red thermally activated delayed fluorescence based on a rigid dibenzo[ f , h ]pyrido[2,3- b ]quinoxaline acceptor",1,,,0,2,0,0,0
+10.1039/d1tc04918f,ok,"Fluorinated dibenzo[ a , c ]-phenazine-based green to red thermally activated delayed fluorescent OLED emitters",1,emitter,emitter,0,2,2,2,0
+10.1039/d2tc00017b,ok,"Isomer engineering of dipyrido[3,2- a :3′,4′- c ]phenazine-acceptor-based red thermally activated delayed fluorescent emitters",1,emitter,emitter,0,2,0,0,0
+10.1039/d3mh00445g,ok,A dual-locked triarylamine donor enables high-performance deep-red/NIR thermally activated delayed fluorescence organic light-emitting diodes,1,,emitter,0,2,0,0,0
+10.1039/d3nj05730e,ok,Synthesis and luminescent properties of spiroacridine-imidazole derivatives,1,,,0,2,0,0,0
+10.1039/d3qm00051f,ok,Efficient thermally activated delayed fluorescence emitters with regioisomeric effects for red/near-infrared organic light-emitting diodes,1,emitter,,0,2,0,0,0
+10.1039/d3qm01170d,ok,Multiplying the electroluminescence efficiencies of red TADF emitters via a regioisomeric approach of the donor unit,1,emitter,emitter,0,2,0,0,0
+10.1039/d3qo01080e,ok,Improving the optoelectronic properties of blue hybridized local and charge-transfer emitters via rational utilization of intramolecular hydrogen bonds,1,emitter,emitter,0,2,0,0,0
+10.1039/d3tc01504a,ok,Isomerization design for improving the efficiency of red thermally activated delayed fluorescence emitters based on pyridopyrazinophenanthroline acceptor,1,emitter,,0,2,0,0,0
+10.1039/d4qo01751j,ok,An acridine and naphthalene-fused chromophore for Rec. 2020 standard deep-blue OLEDs with high color purity and low-efficiency roll-off,1,,emitter,0,2,0,0,0
+10.1039/d4tc00988f,ok,Efficient thermally activated delayed fluorophores featuring multi-donor arms and a π-extended acceptor core,1,,emitter,0,2,0,0,0
+10.1039/d4tc05314a,ok,Precision design for high-performance TADF emitters with novel interlock D–A frameworks,1,emitter,,0,2,0,0,0
+10.1002/adom.202202267,ok,Novel Multiple Resonance Type TADF Emitter as Blue Component for Highly Efficient Blue‐Hazard‐Free White Organic Light‐Emitting Diodes,1,emitter,emitter,0,1,1,1,0
+10.1016/j.cej.2024.154048,ok,Strategic molecular design of efficient solution- and vacuum-processable deep-red thermally activated delayed fluorescence emitters featuring remarkable color saturation,0,emitter,,0,1,0,0,0
+10.1016/j.dyepig.2020.108744,ok,3-Benzoyl-4H-chromen-4-one: A novel twisted acceptor for highly efficient thermally activated delayed fluorescence emitters,0,emitter,,0,1,0,0,0
+10.1016/j.dyepig.2023.111503,ok,Acridin-9(10H)-one based thermally activated delayed fluorescence emitter for highly efficient green OLED,0,emitter,,0,1,0,0,0
+10.1016/j.dyepig.2023.111763,ok,"Advances in the design of functionalized 1,4-diazines as components for photo- or/and electroactive materials",0,,,0,1,0,0,0
+10.1016/j.dyepig.2024.112398,ok,Design and synthesis of efficient red space-confined thermally activated delayed fluorescence emitter,0,emitter,,0,1,0,0,0
+10.1016/j.jlumin.2022.118926,ok,Chrysene and triphenylene based-fluorophores as non-doped deep blue emitters for triplet-triplet annihilation organic light-emitting diodes,0,emitter,,0,1,0,0,0
+10.1016/j.orgel.2021.106415,ok,Efficient and stable single-emitting-layer white organic light-emitting diodes by employing all thermally activated delayed fluorescence emitters,0,emitter,,0,1,0,0,0
+10.1016/j.orgel.2022.106442,ok,Creation of a thermally cross-linkable encapsulated TADF molecule for highly efficient solution-processed hybrid white OLEDs,0,,,0,1,0,0,0
+10.1021/acsami.8b11136,ok,Deep-Blue Oxadiazole-Containing Thermally Activated Delayed Fluorescence Emitters for Organic Light-Emitting Diodes,0,emitter,,0,1,1,1,0
+10.1039/c7tc00025a,ok,"Teaching an old acceptor new tricks: rationally employing 2,1,3-benzothiadiazole as input to design a highly efficient red thermally activated delayed fluorescence emitter",1,emitter,emitter,0,1,0,0,0
+10.1039/c7tc05576e,ok,Highly efficient green organic light emitting diodes with phenanthroimidazole-based thermally activated delayed fluorescence emitters,1,emitter,emitter,0,1,0,0,0
+10.1039/c8tc02179a,ok,Efficient solution-processed orange-red organic light-emitting diodes based on a novel thermally activated delayed fluorescence emitter,1,emitter,emitter,0,1,0,0,0
+10.1039/c8tc06081a,ok,"Isomeric thermally activated delayed fluorescence emitters based on indolo[2,3- b ]acridine electron-donor: a compromising optimization for efficient orange–red organic light-emitting diodes",1,emitter,emitter,0,1,0,0,0
+10.1039/c9tc01498e,ok,Enhanced thermally activated delayed fluorescence through bridge modification in sulfone-based emitters employed in deep blue organic light-emitting diodes,1,emitter,emitter,0,1,0,0,0
+10.1039/c9tc02032b,ok,Thermally activated delayed fluorescence emitters with low concentration sensitivity for highly efficient organic light emitting devices,1,emitter,,0,1,0,0,0
+10.1039/d0tc01811b,ok,"Highly efficient deep-blue fluorescence OLEDs with excellent charge balance based on phenanthro[9,10- d ]oxazole-anthracene derivatives",1,,emitter,0,1,0,0,0
+10.1039/d0tc04465b,ok,High efficiency and long lifetime orange-red thermally activated delayed fluorescent organic light emitting diodes by donor and acceptor engineering,1,,,0,1,0,0,0
+10.1039/d1qm01303c,ok,Acceptor modulation for blue and yellow TADF materials and fabrication of all-TADF white OLED,1,,emitter,0,1,0,0,0
+10.1039/d1tc05696d,ok,Photoluminescence and electrochemiluminescence of thermally activated delayed fluorescence (TADF) emitters containing diphenylphosphine chalcogenide-substituted carbazole donors,1,emitter,,0,1,1,1,0
+10.1039/d2cc00998f,ok,Circularly polarized-thermally activated delayed fluorescent materials based on chiral bicarbazole donors,1,,emitter,0,1,0,0,0
+10.1039/d2mh00639a,ok,A novel orange-red thermally activated delayed fluorescence emitter with high molecular rigidity and planarity realizing 32.5% external quantum efficiency in organic light-emitting diodes,1,emitter,emitter,0,1,0,0,0
+10.1039/d2sc01543a,ok,"Highly efficient and stable deep-blue OLEDs based on narrowband emitters featuring an orthogonal spiro-configured indolo[3,2,1- de ]acridine structure",1,emitter,emitter,0,1,0,0,0
+10.1039/d2tc02283d,ok,Fine-tuned asymmetric blue multiple resonance thermally activated delayed fluorescence emitters with high efficiency and narrow emission band,1,emitter,,0,1,0,0,0
+10.1039/d4tc01214c,ok,"Isomeric modulation of thermally activated delayed fluorescence in dibenzo[ a , c ]phenazine-based (deep) red emitters",1,emitter,,0,1,0,0,0
+10.1039/d4tc01834f,ok,"Highly efficient deep-red to near-infrared thermally activated delayed fluorescence organic light-emitting diodes using a 2,3-bis(4-cyanophenyl)quinoxaline-6,7-dicarbonitrile acceptor",1,,emitter,0,1,0,0,0

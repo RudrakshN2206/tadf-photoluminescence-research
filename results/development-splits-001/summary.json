@@ -1,0 +1,295 @@
+{
+  "input_sha256": {
+    "published_records.csv": "afdf197e3a0f2d3e5df0aeca3ed985f28ceb22dac2b75b9f8b84c09e1b7961f8",
+    "membership.csv": "0148f4c591d6f6661948303b0dc9ae269f5a4b68fae86cc5cef50a8ba39c9cd7"
+  },
+  "software": {
+    "rdkit": "2025.09.6",
+    "numpy": "2.5.5",
+    "scikit_learn": "1.9.1"
+  },
+  "development_source_partition": "train",
+  "seed": 42,
+  "n_folds": 5,
+  "fingerprint": {
+    "type": "Morgan bit vector",
+    "radius": 2,
+    "bits": 2048
+  },
+  "molecules": 312,
+  "verified_molecules": 118,
+  "schemes": {
+    "random_molecule": {
+      "cutoff": null,
+      "groups": 312,
+      "largest_group_molecules": 1,
+      "singleton_groups": 312,
+      "folds": [
+        {
+          "fold": 1,
+          "held_out_molecules": 63,
+          "evaluated_verified_molecules": 24,
+          "evaluated_verified_rows": 26,
+          "verified_training_rows": 99,
+          "broader_training_rows": 256,
+          "max_cross_fold_tanimoto": 0.9615384615384616,
+          "evaluated_publications": 25,
+          "evaluated_publications_shared_with_verified_train": 11,
+          "evaluated_publications_shared_with_broader_train": 13
+        },
+        {
+          "fold": 2,
+          "held_out_molecules": 63,
+          "evaluated_verified_molecules": 24,
+          "evaluated_verified_rows": 25,
+          "verified_training_rows": 100,
+          "broader_training_rows": 256,
+          "max_cross_fold_tanimoto": 1.0,
+          "evaluated_publications": 22,
+          "evaluated_publications_shared_with_verified_train": 8,
+          "evaluated_publications_shared_with_broader_train": 9
+        },
+        {
+          "fold": 3,
+          "held_out_molecules": 62,
+          "evaluated_verified_molecules": 23,
+          "evaluated_verified_rows": 24,
+          "verified_training_rows": 101,
+          "broader_training_rows": 258,
+          "max_cross_fold_tanimoto": 1.0,
+          "evaluated_publications": 22,
+          "evaluated_publications_shared_with_verified_train": 10,
+          "evaluated_publications_shared_with_broader_train": 12
+        },
+        {
+          "fold": 4,
+          "held_out_molecules": 62,
+          "evaluated_verified_molecules": 23,
+          "evaluated_verified_rows": 25,
+          "verified_training_rows": 100,
+          "broader_training_rows": 256,
+          "max_cross_fold_tanimoto": 1.0,
+          "evaluated_publications": 24,
+          "evaluated_publications_shared_with_verified_train": 9,
+          "evaluated_publications_shared_with_broader_train": 11
+        },
+        {
+          "fold": 5,
+          "held_out_molecules": 62,
+          "evaluated_verified_molecules": 24,
+          "evaluated_verified_rows": 25,
+          "verified_training_rows": 100,
+          "broader_training_rows": 258,
+          "max_cross_fold_tanimoto": 0.9615384615384616,
+          "evaluated_publications": 24,
+          "evaluated_publications_shared_with_verified_train": 14,
+          "evaluated_publications_shared_with_broader_train": 14
+        }
+      ]
+    },
+    "similarity_065": {
+      "cutoff": 0.65,
+      "groups": 158,
+      "largest_group_molecules": 24,
+      "singleton_groups": 102,
+      "folds": [
+        {
+          "fold": 1,
+          "held_out_molecules": 75,
+          "evaluated_verified_molecules": 30,
+          "evaluated_verified_rows": 31,
+          "verified_training_rows": 94,
+          "broader_training_rows": 244,
+          "max_cross_fold_tanimoto": 0.6444444444444445,
+          "evaluated_publications": 25,
+          "evaluated_publications_shared_with_verified_train": 2,
+          "evaluated_publications_shared_with_broader_train": 3
+        },
+        {
+          "fold": 2,
+          "held_out_molecules": 59,
+          "evaluated_verified_molecules": 22,
+          "evaluated_verified_rows": 23,
+          "verified_training_rows": 102,
+          "broader_training_rows": 261,
+          "max_cross_fold_tanimoto": 0.6470588235294118,
+          "evaluated_publications": 17,
+          "evaluated_publications_shared_with_verified_train": 3,
+          "evaluated_publications_shared_with_broader_train": 3
+        },
+        {
+          "fold": 3,
+          "held_out_molecules": 59,
+          "evaluated_verified_molecules": 22,
+          "evaluated_verified_rows": 23,
+          "verified_training_rows": 102,
+          "broader_training_rows": 261,
+          "max_cross_fold_tanimoto": 0.6461538461538462,
+          "evaluated_publications": 18,
+          "evaluated_publications_shared_with_verified_train": 0,
+          "evaluated_publications_shared_with_broader_train": 0
+        },
+        {
+          "fold": 4,
+          "held_out_molecules": 59,
+          "evaluated_verified_molecules": 22,
+          "evaluated_verified_rows": 23,
+          "verified_training_rows": 102,
+          "broader_training_rows": 260,
+          "max_cross_fold_tanimoto": 0.6470588235294118,
+          "evaluated_publications": 19,
+          "evaluated_publications_shared_with_verified_train": 4,
+          "evaluated_publications_shared_with_broader_train": 5
+        },
+        {
+          "fold": 5,
+          "held_out_molecules": 60,
+          "evaluated_verified_molecules": 22,
+          "evaluated_verified_rows": 25,
+          "verified_training_rows": 100,
+          "broader_training_rows": 258,
+          "max_cross_fold_tanimoto": 0.6470588235294118,
+          "evaluated_publications": 18,
+          "evaluated_publications_shared_with_verified_train": 5,
+          "evaluated_publications_shared_with_broader_train": 5
+        }
+      ]
+    },
+    "similarity_060": {
+      "cutoff": 0.6,
+      "groups": 120,
+      "largest_group_molecules": 44,
+      "singleton_groups": 76,
+      "folds": [
+        {
+          "fold": 1,
+          "held_out_molecules": 64,
+          "evaluated_verified_molecules": 24,
+          "evaluated_verified_rows": 27,
+          "verified_training_rows": 98,
+          "broader_training_rows": 254,
+          "max_cross_fold_tanimoto": 0.5952380952380952,
+          "evaluated_publications": 20,
+          "evaluated_publications_shared_with_verified_train": 3,
+          "evaluated_publications_shared_with_broader_train": 3
+        },
+        {
+          "fold": 2,
+          "held_out_molecules": 62,
+          "evaluated_verified_molecules": 23,
+          "evaluated_verified_rows": 25,
+          "verified_training_rows": 100,
+          "broader_training_rows": 257,
+          "max_cross_fold_tanimoto": 0.5952380952380952,
+          "evaluated_publications": 22,
+          "evaluated_publications_shared_with_verified_train": 5,
+          "evaluated_publications_shared_with_broader_train": 5
+        },
+        {
+          "fold": 3,
+          "held_out_molecules": 62,
+          "evaluated_verified_molecules": 23,
+          "evaluated_verified_rows": 23,
+          "verified_training_rows": 102,
+          "broader_training_rows": 259,
+          "max_cross_fold_tanimoto": 0.59375,
+          "evaluated_publications": 19,
+          "evaluated_publications_shared_with_verified_train": 1,
+          "evaluated_publications_shared_with_broader_train": 1
+        },
+        {
+          "fold": 4,
+          "held_out_molecules": 62,
+          "evaluated_verified_molecules": 24,
+          "evaluated_verified_rows": 25,
+          "verified_training_rows": 100,
+          "broader_training_rows": 257,
+          "max_cross_fold_tanimoto": 0.5957446808510638,
+          "evaluated_publications": 14,
+          "evaluated_publications_shared_with_verified_train": 2,
+          "evaluated_publications_shared_with_broader_train": 3
+        },
+        {
+          "fold": 5,
+          "held_out_molecules": 62,
+          "evaluated_verified_molecules": 24,
+          "evaluated_verified_rows": 25,
+          "verified_training_rows": 100,
+          "broader_training_rows": 257,
+          "max_cross_fold_tanimoto": 0.5957446808510638,
+          "evaluated_publications": 21,
+          "evaluated_publications_shared_with_verified_train": 1,
+          "evaluated_publications_shared_with_broader_train": 2
+        }
+      ]
+    },
+    "similarity_070": {
+      "cutoff": 0.7,
+      "groups": 193,
+      "largest_group_molecules": 14,
+      "singleton_groups": 140,
+      "folds": [
+        {
+          "fold": 1,
+          "held_out_molecules": 60,
+          "evaluated_verified_molecules": 22,
+          "evaluated_verified_rows": 23,
+          "verified_training_rows": 102,
+          "broader_training_rows": 260,
+          "max_cross_fold_tanimoto": 0.6976744186046512,
+          "evaluated_publications": 20,
+          "evaluated_publications_shared_with_verified_train": 4,
+          "evaluated_publications_shared_with_broader_train": 5
+        },
+        {
+          "fold": 2,
+          "held_out_molecules": 72,
+          "evaluated_verified_molecules": 28,
+          "evaluated_verified_rows": 31,
+          "verified_training_rows": 94,
+          "broader_training_rows": 246,
+          "max_cross_fold_tanimoto": 0.6981132075471698,
+          "evaluated_publications": 22,
+          "evaluated_publications_shared_with_verified_train": 4,
+          "evaluated_publications_shared_with_broader_train": 5
+        },
+        {
+          "fold": 3,
+          "held_out_molecules": 62,
+          "evaluated_verified_molecules": 25,
+          "evaluated_verified_rows": 27,
+          "verified_training_rows": 98,
+          "broader_training_rows": 257,
+          "max_cross_fold_tanimoto": 0.6981132075471698,
+          "evaluated_publications": 19,
+          "evaluated_publications_shared_with_verified_train": 2,
+          "evaluated_publications_shared_with_broader_train": 3
+        },
+        {
+          "fold": 4,
+          "held_out_molecules": 60,
+          "evaluated_verified_molecules": 22,
+          "evaluated_verified_rows": 23,
+          "verified_training_rows": 102,
+          "broader_training_rows": 259,
+          "max_cross_fold_tanimoto": 0.6964285714285714,
+          "evaluated_publications": 20,
+          "evaluated_publications_shared_with_verified_train": 4,
+          "evaluated_publications_shared_with_broader_train": 4
+        },
+        {
+          "fold": 5,
+          "held_out_molecules": 58,
+          "evaluated_verified_molecules": 21,
+          "evaluated_verified_rows": 21,
+          "verified_training_rows": 104,
+          "broader_training_rows": 262,
+          "max_cross_fold_tanimoto": 0.6976744186046512,
+          "evaluated_publications": 18,
+          "evaluated_publications_shared_with_verified_train": 4,
+          "evaluated_publications_shared_with_broader_train": 4
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "protocol": "compound-role-protocol-008",
+  "input_sha256": {
+    "publication_screen.csv": "f8158be6aaac0ffac76afb10832fb9bc41ef611da44431832373d9687267b8a4",
+    "record_roles.csv": "be30900145c1f91c6ea8046c8c5af247496ab6f049aca7fda7270cc2f6c1a759",
+    "flagged_source_review_009.tsv": "83d7471ced76e6c3080d5b260e372ebd6b12b0179760e5bd133dd57a199e165e",
+    "published_records.csv": "afdf197e3a0f2d3e5df0aeca3ed985f28ceb22dac2b75b9f8b84c09e1b7961f8",
+    "molecule_folds.csv": "54049ccd93f61c836f191bd200f65c20c09bdb1d5ecacfaa6b2728c6e8925b2f"
+  },
+  "priority_records_reviewed": 16,
+  "priority_measurement_publications": 12,
+  "priority_by_role": {
+    "unresolved": 1,
+    "OLED host": 4,
+    "TADF emitter": 8,
+    "other documented role": 3
+  },
+  "priority_by_measurement_status": {
+    "unresolved": 6,
+    "annotation_only": 4,
+    "primary_match": 6
+  },
+  "priority_emitter_role_and_primary_measurement_match": {
+    "records": 4,
+    "unique_molecules": 4,
+    "verified_records": 4,
+    "verified_molecules": 4
+  },
+  "priority_emitter_role_and_primary_measurement_match_by_fold": {
+    "publication_only": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 3
+    },
+    "publication_similarity_065": {
+      "1": 0,
+      "2": 3,
+      "3": 1,
+      "4": 0,
+      "5": 0
+    }
+  },
+  "development_by_role": {
+    "TADF emitter": {
+      "records": 41,
+      "unique_molecules": 37,
+      "verified_records": 37,
+      "verified_molecules": 33
+    },
+    "OLED host": {
+      "records": 8,
+      "unique_molecules": 8,
+      "verified_records": 6,
+      "verified_molecules": 6
+    },
+    "other documented role": {
+      "records": 4,
+      "unique_molecules": 4,
+      "verified_records": 4,
+      "verified_molecules": 4
+    },
+    "unresolved": {
+      "records": 268,
+      "unique_molecules": 266,
+      "verified_records": 78,
+      "verified_molecules": 77
+    }
+  },
+  "development_verified_emitter_role_by_fold": {
+    "publication_only": {
+      "1": 9,
+      "2": 7,
+      "3": 6,
+      "4": 3,
+      "5": 8
+    },
+    "publication_similarity_065": {
+      "1": 6,
+      "2": 6,
+      "3": 13,
+      "4": 3,
+      "5": 5
+    }
+  }
+}

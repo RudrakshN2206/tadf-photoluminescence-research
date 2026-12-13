@@ -1,0 +1,5 @@
+record_id,measurement_doi,evidence_status,decision_evidence
+94,10.1016/j.dyepig.2022.110634,unresolved_lineage,Review 010 documents a 555 nm workbook entry for DCz-DPPZ in a doped film and a released toluene row with a DDPhCz-DPPZ structure.
+358,10.1039/d3qo01542d,confirmed_discrepancy,The source measures 519 nm in chloroform. The discussion describes a band around 440 nm in toluene. The release labels the 519 nm row as toluene. Workbook row 252.
+741,10.1002/adom.202001027,confirmed_discrepancy,Review 010 traces 569 nm to THF for DCSBF-BP-PXZ. The released record is labeled toluene and carries a graph consistent with its precursor.
+870,10.1039/d2tc03448d,confirmed_discrepancy,Review 010 confirms the 432 nm value for the named emitter. The released connected formula differs from the primary paper and includes a separate ethane fragment.

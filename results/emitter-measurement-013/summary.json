@@ -1,0 +1,103 @@
+{
+  "protocol": "emitter-measurement-protocol-013",
+  "input_sha256": {
+    "results/fold-source-review-010/record_roles.csv": "ee1897969bb9db0a758b1570638a95ecfa9cc8cffc92417c7ab21cb39cd68de3",
+    "results/audit-001/published_records.csv": "afdf197e3a0f2d3e5df0aeca3ed985f28ceb22dac2b75b9f8b84c09e1b7961f8",
+    "results/compound-role-audit-008/publication_screen.csv": "f8158be6aaac0ffac76afb10832fb9bc41ef611da44431832373d9687267b8a4",
+    "results/flagged-source-review-009/priority_records.csv": "a12c27551e9b4b88c786a06cc0dffc64524210c0423ccc570ae1a3db927f7823",
+    "results/fold-source-review-010/source_checks.csv": "e56e912b945699f4427dfab282f25c21898ab4302b4737320201f97641e273b0",
+    "data/curation/source_quality_exclusions_011.tsv": "e99a26e2b14a4e4d3f8a789962f7e871b6861767b66d53c05468b5bdfe440ed9",
+    "data/curation/emitter_measurement_review_013.tsv": "2935193a655ca4d142a069eef2b1427f9ae69862616e97371cd3950d3a2046f7",
+    "docs/emitter-measurement-protocol-013.md": "88cb7a02b7aa5e953461ad5a6d81c852b1b7669ae3a23953551c24041a6e727c",
+    "results/emitter-measurement-012/measurement_review.csv": "7e38df4002e3346d7e6c6208e0df000dfba5c03f30cef2a9e80ce7e77c3c2cc6",
+    "results/emitter-measurement-012/exact_match_records.csv": "b0575b7ea0ac7d48c974d9e47326a64694e74371ae1856fcf5c899f197f106eb"
+  },
+  "frozen_cohort_input_sha256": {
+    "published_records.csv": "afdf197e3a0f2d3e5df0aeca3ed985f28ceb22dac2b75b9f8b84c09e1b7961f8",
+    "membership.csv": "0148f4c591d6f6661948303b0dc9ae269f5a4b68fae86cc5cef50a8ba39c9cd7",
+    "molecule_folds.csv": "54049ccd93f61c836f191bd200f65c20c09bdb1d5ecacfaa6b2728c6e8925b2f",
+    "summary.json": "02d5bc27465fa98c6ac526f39365263d059e62478c87a4729b7d1dade2a47119"
+  },
+  "review_folds": {
+    "publication_similarity_065": [
+      1,
+      4
+    ]
+  },
+  "priority_papers_per_fold": 5,
+  "priority_papers": 10,
+  "reviewed_records_by_queue": {
+    "priority_publication": 12,
+    "temperature_recheck": 2
+  },
+  "reviewed_records_by_status": {
+    "annotation_only": 9,
+    "figure_consistent": 1,
+    "primary_match": 2,
+    "temperature_flag": 2
+  },
+  "new_role_counts": {
+    "TADF emitter": 9
+  },
+  "new_exact_record_ids": [
+    "286",
+    "433"
+  ],
+  "baseline_exact": {
+    "records": 18,
+    "unique_molecules": 17,
+    "verified_records": 18,
+    "verified_molecules": 17
+  },
+  "baseline_exact_by_fold": {
+    "publication_only": {
+      "1": 5,
+      "2": 3,
+      "3": 3,
+      "4": 3,
+      "5": 3
+    },
+    "publication_similarity_065": {
+      "1": 1,
+      "2": 3,
+      "3": 7,
+      "4": 2,
+      "5": 4
+    }
+  },
+  "exact_total": {
+    "records": 20,
+    "unique_molecules": 19,
+    "verified_records": 20,
+    "verified_molecules": 19
+  },
+  "exact_total_by_fold": {
+    "publication_only": {
+      "1": 5,
+      "2": 3,
+      "3": 3,
+      "4": 3,
+      "5": 5
+    },
+    "publication_similarity_065": {
+      "1": 2,
+      "2": 3,
+      "3": 7,
+      "4": 3,
+      "5": 4
+    }
+  },
+  "added_hold_record_ids": [
+    "358"
+  ],
+  "held_record_ids": [
+    "94",
+    "358",
+    "741",
+    "870"
+  ],
+  "retained_cohort_records": {
+    "verified_toluene": 121,
+    "broader_toluene": 317
+  }
+}
